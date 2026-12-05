@@ -1,0 +1,123 @@
+/**
+ * EMU Japan - Admin Analytics Dashboard Stylesheet
+ * File: public/css/admin/analytics.css
+ */
+
+
+/* ==========================================================================
+   1. LAYOUT CONTAINER & UTILITIES
+   ========================================================================== */
+
+.analytics-container {
+    padding-bottom: 2.5rem;
+}
+
+.extra-small {
+    font-size: 0.75rem;
+}
+
+.fs-7 {
+    font-size: 0.825rem;
+}
+
+
+/* ==========================================================================
+   2. CARDS & HOVER EFFECTS
+   ========================================================================== */
+
+.card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05) !important;
+}
+
+
+/* Subtly colored badges */
+
+.bg-success-subtle {
+    background-color: #ecfdf5 !important;
+    color: #047857 !important;
+}
+
+.bg-danger-subtle {
+    background-color: #fef2f2 !important;
+    color: #b91c1c !important;
+}
+
+.bg-warning-subtle {
+    background-color: #fffbeb !important;
+    color: #b45309 !important;
+}
+
+.bg-info-subtle {
+    background-color: #f0f9ff !important;
+    color: #0369a1 !important;
+}
+
+.bg-primary-subtle {
+    background-color: #eff6ff !important;
+    color: #1d4ed8 !important;
+}
+
+.bg-secondary-subtle {
+    background-color: #f8fafc !important;
+    color: #475569 !important;
+}
+
+
+/* ==========================================================================
+   3. SEGMENTED FILTER & BUTTONS
+   ========================================================================== */
+
+.btn-group.bg-white {
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.btn-group .btn-sm {
+    padding: 0.35rem 0.75rem;
+    font-size: 0.8125rem;
+    border-radius: 0.375rem !important;
+    transition: all 0.2s ease;
+}
+
+
+/* ==========================================================================
+   4. TABLES & PROGRESS BARS
+   ========================================================================== */
+
+.table> :not(caption)>*>* {
+    padding: 0.75rem 0.75rem;
+}
+
+.progress {
+    overflow: hidden;
+}
+
+.progress-bar {
+    transition: width 0.6s ease;
+}
+
+
+/* Custom Border Subtle */
+
+.border-bottom-subtle {
+    border-bottom: 1px solid #f1f5f9 !important;
+}
+
+
+/* ==========================================================================
+   5. CANVAS WRAPPER & RESPONSIVE
+   ========================================================================== */
+
+@media (max-width: 768px) {
+    .btn-group {
+        width: 100%;
+        display: flex;
+    }
+    .btn-group .btn {
+        flex: 1;
+        text-align: center;
+    }
+}

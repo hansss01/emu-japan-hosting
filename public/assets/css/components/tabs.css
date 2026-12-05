@@ -1,0 +1,33 @@
+/* ==========================================================
+   EMU Japan Web
+   components/tabs.css - Multi-purpose Tab Navigation
+   ========================================================== */
+
+.emu-tabs {
+    display: flex;
+    gap: var(--emu-space-2, 8px);
+    border-bottom: 2px solid var(--emu-border-light);
+    margin-bottom: var(--emu-space-5, 24px);
+}
+
+.emu-tab-item {
+    padding: 10px 16px;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--emu-text-secondary);
+    border: none;
+    background: none;
+    border-bottom: 2px solid transparent;
+    margin-bottom: -2px;
+    cursor: pointer;
+    transition: var(--emu-transition-fast);
+}
+
+.emu-tab-item:hover {
+    color: var(--emu-red);
+}
+
+.emu-tab-item.active {
+    color: var(--emu-red);
+    border-bottom-color: var(--emu-red);
+}

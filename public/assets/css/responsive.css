@@ -1,0 +1,116 @@
+/* ==========================================================
+   HERO
+========================================================== */
+
+@media(max-width:992px) {
+    .hero-section {
+        text-align: center;
+    }
+    .hero-title {
+        font-size: 40px;
+    }
+    .hero-description {
+        margin: auto auto 30px;
+    }
+    .hero-image {
+        margin-top: 40px;
+    }
+}
+
+
+/* ==========================================================
+   DASHBOARD
+========================================================== */
+
+@media (max-width:768px) {
+    .dashboard-heading {
+        text-align: center;
+    }
+    .dashboard-card {
+        padding: 20px;
+        min-height: auto;
+    }
+    .dashboard-large {
+        min-height: auto;
+    }
+    .dashboard-icon {
+        width: 60px;
+        height: 60px;
+        min-width: 60px;
+        font-size: 28px;
+    }
+    .dashboard-content h4 {
+        font-size: 20px;
+    }
+    .dashboard-menu {
+        padding: 35px 0;
+    }
+    .dashboard-card {
+        display: flex;
+        align-items: flex-start;
+        flex-wrap: nowrap;
+    }
+    .dashboard-icon {
+        width: 55px;
+        font-size: 24px;
+    }
+    .dashboard-icon i {
+        font-size: 24px;
+    }
+    .dashboard-content h4 {
+        font-size: 18px;
+    }
+    .dashboard-content p {
+        word-break: break-word;
+    }
+}
+
+.community-card {
+    padding: 25px;
+    text-align: center;
+}
+
+
+/* ==========================================================
+   COMMUNITY
+========================================================== */
+
+@media(max-width:992px) {
+    .community-card {
+        padding: 35px;
+        text-align: center;
+    }
+    .community-title {
+        font-size: 28px;
+    }
+    .community-description {
+        max-width: 100%;
+    }
+    .community-info {
+        justify-content: center;
+    }
+    .community-button {
+        width: 100%;
+        margin-top: 10px;
+    }
+}
+
+@media(max-width:576px) {
+    .community-card {
+        padding: 25px;
+    }
+    .community-title {
+        font-size: 24px;
+    }
+    .community-description {
+        font-size: 15px;
+    }
+    .community-info {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .community-info span {
+        width: 100%;
+        text-align: center;
+    }
+}

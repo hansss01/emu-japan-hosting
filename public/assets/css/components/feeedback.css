@@ -1,0 +1,33 @@
+/* ==========================================================
+   EMU Japan Web
+   components/feedback.css - Alert & Status Banner
+   ========================================================== */
+
+.emu-alert {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 14px 16px;
+    border-radius: var(--emu-radius-md);
+    border: 1px solid transparent;
+    font-size: 0.875rem;
+    margin-bottom: var(--emu-space-4, 16px);
+}
+
+.emu-alert-success {
+    background-color: var(--emu-success-light);
+    border-color: rgba(25, 135, 84, 0.2);
+    color: var(--emu-success);
+}
+
+.emu-alert-danger {
+    background-color: var(--emu-danger-light);
+    border-color: rgba(220, 53, 69, 0.2);
+    color: var(--emu-danger);
+}
+
+.emu-alert-info {
+    background-color: var(--emu-info-light);
+    border-color: rgba(13, 110, 253, 0.2);
+    color: var(--emu-info);
+}

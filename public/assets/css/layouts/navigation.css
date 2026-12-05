@@ -1,0 +1,169 @@
+/* ==========================================================
+   EMU Japan Web - Navigation Stylesheet (Full & Smooth)
+   File: public/assets/css/layouts/navigation.css
+========================================================== */
+
+
+/* ----------------------------------------------------------
+   1. DESKTOP NAV CONTAINER
+---------------------------------------------------------- */
+
+.emu-nav {
+    display: flex;
+    align-items: center;
+}
+
+.nav-list {
+    list-style: none;
+}
+
+
+/* ----------------------------------------------------------
+   2. NAV LINKS & ACTIVE STATES
+---------------------------------------------------------- */
+
+.emu-nav-link {
+    font-size: 0.938rem;
+    /* ~15px */
+    font-weight: 500;
+    color: var(--color-text-sub, #4b5563);
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    height: 100%;
+    padding: 0 4px;
+    position: relative;
+    border-bottom: 2px solid transparent;
+    transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+
+/* Hover & Active Indicator Underline */
+
+.emu-nav-link:hover,
+.emu-nav-link.active {
+    color: var(--color-primary, #bc002d);
+    border-bottom-color: var(--color-primary, #bc002d);
+}
+
+
+/* Arrow Icon Customization for Dropdowns */
+
+.emu-nav-link.dropdown-toggle::after {
+    margin-left: 6px;
+    vertical-align: middle;
+    transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.emu-nav-link.dropdown-toggle.show::after {
+    transform: rotate(180deg);
+}
+
+
+/* ----------------------------------------------------------
+   3. CUSTOM DROPDOWN MENU (SUPER SMOOTH ANIMATION)
+---------------------------------------------------------- */
+
+
+/* State Sembunyi: Memakai display block agar CSS Transition bekerja presisi */
+
+.emu-dropdown-menu {
+    display: block !important;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(10px) scale(0.98);
+    pointer-events: none;
+    /* Transisi Halus Berbasis GPU Acceleration */
+    transition: opacity 0.25s cubic-bezier(0.16, 1, 0.3, 1), transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), visibility 0.25s;
+    /* Styling Visual */
+    border: 1px solid var(--color-border, #e5e7eb);
+    border-radius: 10px;
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.08), 0 8px 10px -6px rgba(0, 0, 0, 0.03);
+    padding: 8px;
+    margin-top: 8px !important;
+    background-color: #ffffff;
+    min-width: 180px;
+}
+
+
+/* State Muncul / Aktif */
+
+.emu-dropdown-menu.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0) scale(1);
+    pointer-events: auto;
+}
+
+
+/* ----------------------------------------------------------
+   4. DROPDOWN ITEMS & HOVER MICRO-INTERACTION
+---------------------------------------------------------- */
+
+.emu-dropdown-menu .dropdown-item {
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--color-text-main, #374151);
+    padding: 8px 12px;
+    border-radius: 6px;
+    transition: background-color 0.15s ease, color 0.15s ease, transform 0.15s ease;
+}
+
+
+/* Hover item bergeser 3px ke kanan */
+
+.emu-dropdown-menu .dropdown-item:hover {
+    background-color: var(--color-bg-hover, #f3f4f6);
+    color: var(--color-primary, #bc002d);
+    transform: translateX(3px);
+}
+
+.emu-dropdown-menu .dropdown-item.active {
+    background-color: rgba(188, 0, 45, 0.08);
+    color: var(--color-primary, #bc002d);
+    font-weight: 600;
+}
+
+
+/* Tombol Keluar / Logout */
+
+.text-danger-emu {
+    color: #dc2626 !important;
+}
+
+.text-danger-emu:hover {
+    background-color: #fef2f2 !important;
+    color: #991b1b !important;
+}
+
+
+/* Separator Divider */
+
+.emu-dropdown-menu .dropdown-divider {
+    margin: 6px 0;
+    border-color: var(--color-border, #f3f4f6);
+}
+
+
+/* ----------------------------------------------------------
+   5. HOVER OTOMATIS DI DESKTOP (LAYAR >= 1200px)
+---------------------------------------------------------- */
+
+@media (min-width: 1200px) {
+    /* Munculkan dropdown otomatis saat item di-hover */
+    .nav-item.dropdown:hover .emu-dropdown-menu {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0) scale(1);
+        pointer-events: auto;
+    }
+    /* Putar indikator panah saat item di-hover */
+    .nav-item.dropdown:hover .emu-nav-link.dropdown-toggle::after {
+        transform: rotate(180deg);
+    }
+    /* Beri warna aktif pada link saat menu di-hover */
+    .nav-item.dropdown:hover .emu-nav-link {
+        color: var(--color-primary, #bc002d);
+        border-bottom-color: var(--color-primary, #bc002d);
+    }
+}

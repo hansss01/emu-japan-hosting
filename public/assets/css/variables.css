@@ -1,0 +1,122 @@
+/* ==========================================================
+   EMU Japan Web
+   variables.css - Central Design Tokens
+   Version : 1.0 
+========================================================== */
+
+
+/* ==========================================================
+   1. FONT IMPORTS (Local Montserrat)
+========================================================== */
+
+@font-face {
+    font-family: 'Montserrat';
+    src: url('../fonts/montserrat/Montserrat-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    src: url('../fonts/montserrat/Montserrat-Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    src: url('../fonts/montserrat/Montserrat-SemiBold.ttf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    src: url('../fonts/montserrat/Montserrat-Bold.ttf') format('truetype');
+    font-weight: 700;
+    font-style: normal;
+}
+
+
+/* ==========================================================
+   2. DESIGN TOKENS (--emu-*) - UPDATED BRAND PALETTE
+========================================================== */
+
+:root {
+    /* --- BRAND COLORS (Disesuaikan dengan Logo) --- */
+    --emu-red: #7D0802;
+    /* Merah Utama Identitas Logo EMU & CTA */
+    --emu-red-hover: #960A03;
+    /* Hover State (Satu tingkat lebih cerah untuk kontras interaktif) */
+    --emu-red-dark: #5A0501;
+    /* Active State / Dark Accent / Pressed */
+    --emu-red-light: #F9EAEA;
+    /* Soft Highlight / Active Item Fill / Light Accent */
+    /* --- BACKGROUND & SURFACE --- */
+    --emu-bg: #F8F9FA;
+    /* Background Utama Halaman */
+    --emu-white: #FFFFFF;
+    /* Surface Card, Modal, & Dropdown (Warna Logo) */
+    --emu-surface-soft: #F1F3F5;
+    /* Neutral Background / Hover Item */
+    --emu-surface-muted: #E2E2E2;
+    /* Neutral Surface Ringan */
+    /* --- TYPOGRAPHY COLORS --- */
+    --emu-text: #000000;
+    /* Primary Heading & Body Text (Warna Logo) */
+    --emu-text-secondary: #333333;
+    /* Subheading & Context Text */
+    --emu-text-muted: #666666;
+    /* Captions & Secondary Details */
+    --emu-text-disabled: #A6A6A6;
+    /* Disabled State Text (Warna Logo Gray) */
+    /* --- BORDER & DIVIDERS --- */
+    --emu-border: #A6A6A6;
+    /* Garis Batas / Border Card Utama (Warna Logo Gray) */
+    --emu-border-light: #E0E0E0;
+    /* Garis Pemisah Halus (Divider) */
+    --emu-border-strong: #7D0802;
+    /* Border Focus Outline / Active Input */
+    /* --- SYSTEM STATUS COLORS --- */
+    --emu-success: #198754;
+    /* Jawaban Benar / Selesai */
+    --emu-success-light: rgba(25, 135, 84, 0.08);
+    --emu-warning: #FFC107;
+    /* Peringatan / In Progress */
+    --emu-warning-light: rgba(255, 193, 7, 0.12);
+    --emu-danger: #DC3545;
+    /* Jawaban Salah / Error */
+    --emu-danger-light: rgba(220, 53, 69, 0.08);
+    --emu-info: #0D6EFD;
+    /* Informasi Tambahan */
+    --emu-info-light: rgba(13, 110, 253, 0.08);
+    /* --- TYPOGRAPHY --- */
+    --emu-font-primary: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    /* --- SPACING SYSTEM (Kelipatan 4/8) --- */
+    --emu-space-1: 4px;
+    --emu-space-2: 8px;
+    --emu-space-3: 12px;
+    --emu-space-4: 16px;
+    --emu-space-5: 24px;
+    --emu-space-6: 32px;
+    --emu-space-7: 48px;
+    --emu-space-8: 64px;
+    /* --- BORDER RADIUS --- */
+    --emu-radius-sm: 6px;
+    /* Badge & Small Elements */
+    --emu-radius-md: 8px;
+    /* Button, Form Input, & Cards */
+    --emu-radius-lg: 12px;
+    /* Hero Banner & Large Modals */
+    --emu-radius-pill: 999px;
+    /* Rounded Buttons & Badges */
+    /* --- SHADOW SYSTEM (Halus & Clean) --- */
+    --emu-shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.08);
+    --emu-shadow-md: 0 4px 12px rgba(0, 0, 0, 0.1);
+    /* --- TRANSITIONS --- */
+    --emu-transition-fast: 150ms ease;
+    --emu-transition: 250ms ease;
+    /* --- LAYOUT CONSTRAINTS --- */
+    --emu-container-width: 1200px;
+    --emu-navbar-height: 72px;
+}

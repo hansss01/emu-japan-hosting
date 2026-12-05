@@ -1,0 +1,256 @@
+/* ==========================================
+   EMU JAPAN ADMIN - HEADER & NAVIGATION CSS
+   ========================================== */
+
+
+/* 1. Header Base Style */
+
+.admin-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 64px;
+    padding: 0 1.5rem;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e5e7eb;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    /* Layer di atas konten utama */
+    overflow: visible !important;
+    /* CRITICAL: Mencegah dropdown profil terpotong */
+}
+
+
+/* 2. Header Left & Toggle Buttons */
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+
+/* Style Umum Tombol Toggle Sidebar */
+
+.sidebar-toggle-btn {
+    width: 38px;
+    height: 38px;
+    padding: 0;
+    background: transparent;
+    border: 1px solid #e5e7eb;
+    border-radius: 0.375rem;
+    color: #4b5563;
+    font-size: 1.25rem;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+
+.sidebar-toggle-btn:hover {
+    background-color: #f3f4f6;
+    color: #111827;
+    border-color: #d1d5db;
+}
+
+
+/* Control Breakpoint Visibility untuk Hamburger & Collapse Toggle */
+
+#sidebarCollapseBtn {
+    display: inline-flex;
+}
+
+#sidebarMobileToggle {
+    display: none;
+}
+
+
+/* Responsive Toggle visibility untuk layar Mobile & Tablet (< 992px) */
+
+@media (max-width: 991.98px) {
+    #sidebarCollapseBtn {
+        display: none !important;
+        /* Sembunyikan toggle desktop di mobile */
+    }
+    #sidebarMobileToggle {
+        display: inline-flex !important;
+        /* Tampilkan hamburger hanya di mobile */
+    }
+    .admin-header {
+        padding: 0 1rem;
+    }
+}
+
+
+/* Header Title/Context */
+
+.header-context .context-title {
+    font-weight: 600;
+    color: #1f2937;
+    font-size: 1rem;
+}
+
+
+/* 3. Header Right & Profile Section */
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+
+/* Profile Dropdown Container */
+
+.header-right .dropdown {
+    position: relative;
+    overflow: visible;
+}
+
+
+/* Profile Trigger Button */
+
+.header-user-btn {
+    display: flex;
+    align-items: center;
+    gap: 0.625rem;
+    padding: 0.375rem 0.625rem;
+    background: transparent;
+    border: 1px solid transparent;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    user-select: none;
+    transition: background-color 0.15s ease-in-out;
+}
+
+.header-user-btn:hover,
+.header-user-btn:focus {
+    background-color: #f3f4f6;
+    outline: none;
+}
+
+
+/* Avatar Styling */
+
+.user-avatar {
+    width: 36px;
+    height: 36px;
+    min-width: 36px;
+    border-radius: 50%;
+    background-color: #e53935;
+    /* Primary Red EMU Japan */
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 0.875rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* User Text Info */
+
+.user-info {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+.user-name {
+    font-size: 0.8125rem;
+    font-weight: 600;
+    color: #111827;
+    line-height: 1.2;
+}
+
+.user-role {
+    font-size: 0.725rem;
+    color: #6b7280;
+    line-height: 1.2;
+}
+
+
+/* 4. Profile Submenu / Dropdown Menu Styles */
+
+.header-right .dropdown-menu {
+    position: absolute !important;
+    top: calc(100% + 0.5rem) !important;
+    right: 0 !important;
+    left: auto !important;
+    z-index: 1050 !important;
+    /* Memastikan dropdown berada di atas elemen lain */
+    min-width: 200px;
+    padding: 0.5rem 0;
+    margin: 0;
+    background-color: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 0.5rem;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05) !important;
+    /* Animation & Default State */
+    display: none;
+    opacity: 0;
+    transform: translateY(-8px);
+    transition: opacity 0.15s ease-in-out, transform 0.15s ease-in-out;
+}
+
+
+/* Tampilan Aktif Dropdown (Bisa via JS class '.show') */
+
+.header-right .dropdown-menu.show {
+    display: block !important;
+    opacity: 1 !important;
+    transform: translateY(0) !important;
+}
+
+
+/* Items di dalam Dropdown Profile */
+
+.header-right .dropdown-item {
+    display: flex;
+    align-items: center;
+    padding: 0.5rem 1rem;
+    font-size: 0.84rem;
+    font-weight: 500;
+    color: #374151;
+    text-decoration: none;
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.header-right .dropdown-item i {
+    font-size: 1rem;
+    margin-right: 0.625rem;
+    color: #6b7280;
+    transition: color 0.15s ease;
+}
+
+.header-right .dropdown-item:hover {
+    background-color: #f9fafb;
+    color: #111827;
+}
+
+.header-right .dropdown-item:hover i {
+    color: #111827;
+}
+
+
+/* Specific Style untuk Tombol Keluar (Danger) */
+
+.header-right .dropdown-item.text-danger {
+    color: #dc2626;
+}
+
+.header-right .dropdown-item.text-danger i {
+    color: #dc2626;
+}
+
+.header-right .dropdown-item.text-danger:hover {
+    background-color: #fef2f2;
+    color: #b91c1c;
+}
+
+.header-right .dropdown-divider {
+    height: 1px;
+    margin: 0.375rem 0;
+    overflow: hidden;
+    background-color: #f3f4f6;
+    border: none;
+}

@@ -1,0 +1,169 @@
+/* ==========================================================================
+   EMU JAPAN ADMIN - DASHBOARD OVERVIEW STYLESHEET
+   File: public/assets/css/admin/dashboard-overview.css
+   Consumes Design Tokens from: admin-core.css
+   ========================================================================== */
+
+
+/* ==========================================================================
+   1. LAYOUT CONTAINER & UTILITIES
+   ========================================================================== */
+
+.fs-xs {
+    font-size: var(--admin-fs-xs, 0.75rem) !important;
+}
+
+.fs-sm {
+    font-size: var(--admin-fs-sm, 0.8125rem) !important;
+}
+
+.fs-body {
+    font-size: var(--admin-fs-body, 0.875rem) !important;
+}
+
+
+/* Custom Semantic Helper Colors */
+
+.text-indigo {
+    color: #6366F1 !important;
+}
+
+.text-teal {
+    color: #0D9488 !important;
+}
+
+
+/* ==========================================================================
+   2. KPI CARDS INTERACTION (OVERVIEW METRICS)
+   ========================================================================== */
+
+.kpi-card-clickable {
+    transition: var(--admin-transition);
+    border: 2px solid transparent !important;
+}
+
+.kpi-card-clickable:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--admin-shadow-hover) !important;
+}
+
+
+/* Active State KPI (Standard Crimson Focus) */
+
+.kpi-card-clickable.active-kpi {
+    border-color: var(--admin-primary) !important;
+    background-color: var(--admin-primary-subtle) !important;
+}
+
+
+/* ==========================================================================
+   3. METRIC SELECTOR TAB (GROWTH CHART)
+   ========================================================================== */
+
+.nav-pills-custom {
+    background-color: var(--admin-bg-section);
+    padding: 0.25rem;
+    border-radius: var(--admin-radius-sm);
+    border: 1px solid var(--admin-border-color);
+}
+
+.nav-pills-custom .nav-link {
+    color: var(--admin-text-muted);
+    border-radius: var(--admin-radius-sm);
+    margin-left: 2px;
+    font-weight: 500;
+    font-size: var(--admin-fs-sm);
+    padding: 0.35rem 0.75rem;
+    border: 1px solid transparent;
+    transition: var(--admin-transition);
+}
+
+.nav-pills-custom .nav-link:hover {
+    color: var(--admin-text-main);
+    background-color: var(--admin-bg-main);
+}
+
+.nav-pills-custom .nav-link.active {
+    background-color: var(--admin-card-bg);
+    color: var(--admin-dark);
+    box-shadow: var(--admin-shadow-sm);
+    border-color: var(--admin-border-color);
+}
+
+
+/* ==========================================================================
+   4. SCROLLABLE ACTIVITY FEED
+   ========================================================================== */
+
+.activity-feed-scroll {
+    max-height: 420px;
+    overflow-y: auto;
+    scroll-behavior: smooth;
+}
+
+
+/* Sleek Scrollbar */
+
+.activity-feed-scroll::-webkit-scrollbar {
+    width: 5px;
+}
+
+.activity-feed-scroll::-webkit-scrollbar-track {
+    background: var(--admin-bg-section);
+    border-radius: var(--admin-radius-pill);
+}
+
+.activity-feed-scroll::-webkit-scrollbar-thumb {
+    background: var(--admin-border-color);
+    border-radius: var(--admin-radius-pill);
+}
+
+.activity-feed-scroll::-webkit-scrollbar-thumb:hover {
+    background: var(--admin-text-light);
+}
+
+.activity-icon-wrapper {
+    flex-shrink: 0;
+    transition: var(--admin-transition);
+}
+
+.border-bottom-subtle {
+    border-bottom: 1px solid var(--admin-border-subtle) !important;
+}
+
+.list-group-item:last-child.border-bottom-subtle {
+    border-bottom: 0 !important;
+}
+
+
+/* ==========================================================================
+   5. QUICK ACTIONS BUTTONS
+   ========================================================================== */
+
+.quick-action-btn {
+    transition: var(--admin-transition);
+    font-weight: 500;
+    font-size: var(--admin-fs-body);
+}
+
+.quick-action-btn:hover {
+    transform: translateX(4px);
+}
+
+
+/* ==========================================================================
+   6. RESPONSIVE BREAKPOINTS
+   ========================================================================== */
+
+@media (max-width: 768px) {
+    .nav-pills-custom {
+        width: 100%;
+        display: flex;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+    .nav-pills-custom .nav-link {
+        flex: 1;
+        text-align: center;
+    }
+}

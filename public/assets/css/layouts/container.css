@@ -1,0 +1,18 @@
+/* ==========================================================
+   EMU JAPAN
+   GLOBAL CONTENT CONTAINER (LAYOUT TOKEN)
+========================================================== */
+
+.container-emu {
+    width: min(100% - 48px, 1200px);
+    margin-inline: auto;
+}
+
+
+/* Responsive adjustment untuk mobile view */
+
+@media (max-width: 767.98px) {
+    .container-emu {
+        width: min(100% - 32px, 1200px);
+    }
+}

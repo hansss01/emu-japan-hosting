@@ -1,0 +1,169 @@
+/* ==========================================================
+   EMU Japan Web
+   public/assets/css/utilities.css - Global Utility Classes
+   Version : 2.0 (Refactored for Modular Architecture)
+========================================================== */
+
+
+/* ==========================================================
+   1. GLOBAL CONTAINER & SECTION LAYOUT
+========================================================== */
+
+
+/* Standard Content Canvas EMU Japan */
+
+.container-emu {
+    width: 100% !important;
+    max-width: var(--emu-container-width, 1200px) !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    padding-left: var(--emu-space-5, 24px) !important;
+    padding-right: var(--emu-space-5, 24px) !important;
+    box-sizing: border-box !important;
+}
+
+
+/* Responsif Padding Layar Mobile */
+
+@media (max-width: 767.98px) {
+    .container-emu {
+        padding-left: var(--emu-space-4, 16px) !important;
+        padding-right: var(--emu-space-4, 16px) !important;
+    }
+}
+
+
+/* Section Vertical Padding Wrapper */
+
+.section-emu {
+    width: 100%;
+    padding-block: var(--emu-space-7, 48px);
+}
+
+.section-emu-sm {
+    width: 100%;
+    padding-block: var(--emu-space-6, 32px);
+}
+
+.section-emu-lg {
+    width: 100%;
+    padding-block: var(--emu-space-8, 64px);
+}
+
+
+/* ==========================================================
+   2. COLOR & BACKGROUND UTILITIES
+========================================================== */
+
+
+/* Text Colors */
+
+.text-emu-red {
+    color: var(--emu-red) !important;
+}
+
+.text-emu-secondary {
+    color: var(--emu-text-secondary) !important;
+}
+
+.text-emu-muted {
+    color: var(--emu-text-muted) !important;
+}
+
+
+/* Background Colors */
+
+.bg-emu-surface {
+    background-color: var(--emu-white) !important;
+}
+
+.bg-emu-bg {
+    background-color: var(--emu-bg) !important;
+}
+
+.bg-emu-soft {
+    background-color: var(--emu-surface-soft) !important;
+}
+
+.bg-emu-red-light {
+    background-color: var(--emu-red-light) !important;
+}
+
+
+/* ==========================================================
+   3. BORDER & RADIUS UTILITIES
+========================================================== */
+
+.border-emu {
+    border: 1px solid var(--emu-border) !important;
+}
+
+.border-emu-light {
+    border: 1px solid var(--emu-border-light) !important;
+}
+
+.border-emu-strong {
+    border: 1px solid var(--emu-border-strong) !important;
+}
+
+.rounded-emu-sm {
+    border-radius: var(--emu-radius-sm, 6px) !important;
+}
+
+.rounded-emu-md {
+    border-radius: var(--emu-radius-md, 8px) !important;
+}
+
+.rounded-emu-lg {
+    border-radius: var(--emu-radius-lg, 12px) !important;
+}
+
+.rounded-emu-pill {
+    border-radius: var(--emu-radius-pill, 999px) !important;
+}
+
+
+/* ==========================================================
+   4. SHADOW UTILITIES
+========================================================== */
+
+.shadow-emu-sm {
+    box-shadow: var(--emu-shadow-sm) !important;
+}
+
+.shadow-emu-md {
+    box-shadow: var(--emu-shadow-md) !important;
+}
+
+
+/* ==========================================================
+   5. DISPLAY & VISIBILITY HELPERS
+========================================================== */
+
+.hidden,
+.d-none-emu {
+    display: none !important;
+}
+
+.object-fit-cover {
+    object-fit: cover !important;
+}
+
+.object-fit-contain {
+    object-fit: contain !important;
+}
+
+
+/* Flexbox Quick Alignment Helpers */
+
+.flex-center {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+.flex-between {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+}

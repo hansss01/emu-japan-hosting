@@ -1,0 +1,325 @@
+/* ==========================================================
+   EMU JAPAN WEB
+   Dashboard / Learning Menu Stylesheet
+   ========================================================== */
+
+
+/* ==========================================================
+   GUEST PROGRESS BANNER STYLES
+========================================================== */
+
+.bento-user-progress-wrapper {
+    width: 100%;
+}
+
+.emu-guest-banner-card {
+    background-color: var(--emu-white, #FFFFFF);
+    border: 1px solid var(--emu-border-light, #E0E0E0);
+    border-radius: var(--emu-radius-lg, 12px);
+    padding: var(--emu-space-6, 32px) var(--emu-space-5, 24px);
+    box-shadow: var(--emu-shadow-sm, 0 1px 3px rgba(0, 0, 0, 0.05));
+    transition: box-shadow var(--emu-transition, 250ms ease);
+}
+
+.emu-guest-banner-card:hover {
+    box-shadow: var(--emu-shadow-md, 0 4px 12px rgba(0, 0, 0, 0.08));
+}
+
+.emu-guest-banner-body {
+    max-width: 680px;
+    margin: 0 auto;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+/* Eyebrow Tag */
+
+.emu-guest-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 12px;
+    background-color: var(--emu-red-light, #F9EAEA);
+    color: var(--emu-red, #7D0802);
+    font-size: 0.75rem;
+    /* 12px */
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    border-radius: var(--emu-radius-pill, 999px);
+    margin-bottom: var(--emu-space-3, 12px);
+}
+
+.emu-eyebrow-dot {
+    width: 6px;
+    height: 6px;
+    background-color: var(--emu-red, #7D0802);
+    border-radius: 50%;
+}
+
+
+/* Headline */
+
+.emu-guest-title {
+    font-size: 1.5rem;
+    /* 24px */
+    font-weight: 700;
+    color: var(--emu-text, #000000);
+    line-height: 1.3;
+    margin-bottom: var(--emu-space-2, 8px);
+    letter-spacing: -0.02em;
+}
+
+
+/* Subtitle */
+
+.emu-guest-desc {
+    font-size: 0.938rem;
+    /* 15px */
+    color: var(--emu-text-muted, #666666);
+    line-height: 1.5;
+    margin-bottom: var(--emu-space-5, 24px);
+    max-width: 560px;
+}
+
+
+/* Feature Highlights (Pills) */
+
+.emu-guest-features {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: var(--emu-space-5, 24px);
+}
+
+.emu-feature-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 14px;
+    background-color: var(--emu-surface-soft, #F1F3F5);
+    color: var(--emu-text-secondary, #333333);
+    font-size: 0.813rem;
+    /* 13px */
+    font-weight: 500;
+    border-radius: var(--emu-radius-pill, 999px);
+    border: 1px solid var(--emu-border-light, #E0E0E0);
+}
+
+.emu-feature-pill i {
+    color: var(--emu-red, #7D0802);
+    font-size: 0.9rem;
+}
+
+
+/* CTA Actions */
+
+.emu-guest-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+@media (min-width: 576px) {
+    .emu-guest-actions {
+        flex-direction: row;
+        gap: 16px;
+    }
+}
+
+.btn-emu-login-red {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 24px;
+    background-color: var(--emu-red, #7D0802);
+    color: var(--emu-white, #FFFFFF) !important;
+    font-size: 0.875rem;
+    /* 14px */
+    font-weight: 600;
+    border-radius: var(--emu-radius-md, 8px);
+    text-decoration: none;
+    transition: background-color var(--emu-transition-fast, 150ms ease), transform var(--emu-transition-fast, 150ms ease);
+}
+
+.btn-emu-login-red:hover {
+    background-color: var(--emu-red-hover, #960A03);
+    transform: translateY(-1px);
+}
+
+.emu-guest-register-text {
+    font-size: 0.875rem;
+    /* 14px */
+    color: var(--emu-text-muted, #666666);
+}
+
+.emu-guest-register-link {
+    color: var(--emu-red, #7D0802);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.emu-guest-register-link:hover {
+    text-decoration: underline;
+}
+
+.dashboard-menu {
+    padding: 50px 0;
+}
+
+.dashboard-heading {
+    margin-bottom: 35px;
+}
+
+.dashboard-heading h2 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--primary);
+    margin-bottom: 8px;
+}
+
+.dashboard-heading p {
+    color: var(--text-light);
+    margin-bottom: 0;
+}
+
+
+/* ==========================================================
+   DASHBOARD CARD
+   ========================================================== */
+
+.dashboard-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    background: #ffffff;
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 24px;
+    min-height: 150px;
+    height: 100%;
+    /* Mengisi tinggi kolom secara merata */
+    color: var(--text);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    text-decoration: none !important;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(157, 11, 3, 0.12);
+    border-color: var(--primary);
+    color: inherit;
+}
+
+
+/* ==========================================================
+   ICON STYLING
+   ========================================================== */
+
+.dashboard-icon {
+    width: 70px;
+    height: 70px;
+    min-width: 70px;
+    border-radius: 15px;
+    background: #fdf0ef;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 34px;
+    font-weight: 700;
+    color: var(--primary);
+    transition: all 0.3s ease;
+}
+
+.dashboard-icon i {
+    font-size: 30px;
+}
+
+
+/* HOVER EFFECT PADA ICON & JUDUL */
+
+.dashboard-card:hover .dashboard-icon {
+    background: var(--primary);
+    color: #ffffff;
+}
+
+.dashboard-card:hover .dashboard-icon i {
+    color: #ffffff;
+}
+
+.dashboard-card:hover h4 {
+    color: var(--primary);
+}
+
+
+/* ==========================================================
+   CONTENT & TYPOGRAPHY
+   ========================================================== */
+
+.dashboard-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.dashboard-content h4 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    transition: color 0.3s ease;
+}
+
+.dashboard-content p {
+    color: var(--text-light);
+    font-size: 15px;
+    margin-bottom: 0;
+    line-height: 1.6;
+}
+
+.dashboard-link-action {
+    display: inline-block;
+    margin-top: 12px;
+    font-weight: 700;
+    color: var(--primary);
+    transition: transform 0.2s ease;
+}
+
+.dashboard-card:hover .dashboard-link-action {
+    transform: translateX(5px);
+}
+
+
+/* ==========================================================
+   CARD SIZES
+   ========================================================== */
+
+.dashboard-small {
+    min-height: 140px;
+}
+
+.dashboard-medium {
+    min-height: 180px;
+}
+
+.dashboard-large {
+    min-height: 300px;
+}
+
+
+/* COMING SOON VARIANT */
+
+.dashboard-coming {
+    background: linear-gradient(135deg, #ffffff, #f8f8f8);
+    border-style: dashed;
+    opacity: 0.8;
+}
+
+.dashboard-coming .dashboard-icon {
+    background: #ececec;
+    color: var(--text-light);
+}

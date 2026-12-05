@@ -1,0 +1,205 @@
+/* ==========================================================
+   EMU JAPAN - CHARACTER HERO COMPONENT STYLESHEET
+   File: public/assets/css/pages/characters/hero.css
+   System: EMU Japan Design System v2.3
+   ========================================================== */
+
+
+/* Universal Template Eyebrow Styling */
+
+.snapshot-eyebrow {
+    font-size: 0.7rem;
+}
+
+.snapshot-eyebrow i {
+    font-size: 0.85rem;
+    color: var(--emu-red, #7D0802) !important;
+}
+
+.snapshot-eyebrow span {
+    letter-spacing: 0.08em;
+    color: var(--emu-red, #7D0802) !important;
+}
+
+@media (min-width: 768px) {
+    .snapshot-eyebrow {
+        font-size: 0.8rem;
+    }
+    .snapshot-eyebrow i {
+        font-size: 1.1rem;
+    }
+}
+
+
+/* 1. Segmented Control Switcher */
+
+.character-segmented-control {
+    display: inline-flex;
+    background-color: var(--emu-white, #FFFFFF);
+    border: 1px solid var(--emu-border, #A6A6A6);
+    border-radius: var(--emu-radius-md, 8px);
+    padding: 3px;
+    gap: 4px;
+}
+
+.character-segmented-control .control-item {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px 16px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--emu-text-muted, #666666);
+    border-radius: var(--emu-radius-sm, 6px);
+    text-decoration: none !important;
+    transition: var(--emu-transition-fast, 150ms ease);
+}
+
+.character-segmented-control .control-item:hover {
+    color: var(--emu-text, #000000);
+    background-color: var(--emu-surface-soft, #F1F3F5);
+}
+
+.character-segmented-control .control-item.active {
+    background-color: var(--emu-red, #7D0802) !important;
+    color: var(--emu-white, #FFFFFF) !important;
+}
+
+.character-segmented-control .control-item .jp-sub {
+    font-size: 0.8rem;
+    opacity: 0.8;
+}
+
+.character-segmented-control .control-item.active .jp-sub {
+    color: var(--emu-white, #FFFFFF) !important;
+    opacity: 0.9;
+}
+
+
+/* 2. Hero Card Container */
+
+.character-hero-card {
+    position: relative;
+    background: var(--emu-white, #FFFFFF);
+    border: 1px solid var(--emu-border, #A6A6A6);
+    border-radius: var(--emu-radius-lg, 12px);
+    padding: var(--emu-space-4, 16px);
+    overflow: hidden;
+    box-shadow: var(--emu-shadow-sm, 0 1px 3px rgba(0, 0, 0, 0.08));
+}
+
+@media (min-width: 768px) {
+    .character-hero-card {
+        padding: var(--emu-space-5, 24px);
+    }
+}
+
+
+/* Watermark Background */
+
+.hero-card-watermark {
+    position: absolute;
+    right: 15px;
+    bottom: -10px;
+    font-size: 5.5rem;
+    font-weight: 800;
+    line-height: 1;
+    color: var(--emu-text, #000000);
+    opacity: 0.04;
+    user-select: none;
+    pointer-events: none;
+    font-family: var(--emu-font-jp, "Noto Sans JP", sans-serif);
+}
+
+@media (min-width: 768px) {
+    .hero-card-watermark {
+        font-size: 7.5rem;
+        right: 25px;
+    }
+}
+
+
+/* 3. Hero Typography & Elements */
+
+.character-hero-title {
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: var(--emu-text, #000000);
+    letter-spacing: -0.01em;
+}
+
+@media (min-width: 768px) {
+    .character-hero-title {
+        font-size: 1.5rem;
+    }
+}
+
+.japanese-label {
+    color: var(--emu-text-muted, #666666);
+}
+
+.character-progress-percent {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--emu-red, #7D0802);
+}
+
+@media (min-width: 768px) {
+    .character-progress-percent {
+        font-size: 2.25rem;
+    }
+}
+
+
+/* 4. Stats Layout Engine (Mobile Ringkas Horizontal, Desktop Stacked Asli) */
+
+.character-stats-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    margin-top: 6px;
+}
+
+.character-stats-wrapper .stat-percent-box {
+    order: 2;
+}
+
+.character-stats-wrapper .stat-text-box {
+    order: 1;
+}
+
+
+/* Desktop Breakpoint Reset (Kembali ke Tata Letak Asli) */
+
+@media (min-width: 768px) {
+    .character-stats-wrapper {
+        display: block;
+        width: auto;
+        margin-top: 0;
+        text-align: right;
+    }
+    .character-stats-wrapper .stat-percent-box {
+        order: unset;
+    }
+    .character-stats-wrapper .stat-text-box {
+        order: unset;
+    }
+}
+
+
+/* 5. Progress Bar */
+
+.character-hero-progress {
+    height: 6px;
+    background-color: var(--emu-surface-soft, #F1F3F5);
+    border-radius: var(--emu-radius-pill, 999px);
+    overflow: hidden;
+    margin-top: 10px;
+}
+
+.character-hero-progress .progress-bar {
+    background-color: var(--emu-red, #7D0802);
+    border-radius: var(--emu-radius-pill, 999px);
+    transition: width 350ms ease-in-out;
+}

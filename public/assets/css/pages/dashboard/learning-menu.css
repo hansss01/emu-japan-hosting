@@ -1,0 +1,225 @@
+/* ==========================================================
+   EMU JAPAN - LEARNING MENU STYLESHEET (UNIFIED DESIGN v2.3)
+   File: public/assets/css/pages/dashboard/learning-menu.css
+   ========================================================== */
+
+
+/* Header & Eyebrow Label */
+
+.emu-hub-header {
+    text-align: center;
+}
+
+@media (min-width: 768px) {
+    .emu-hub-header {
+        text-align: left;
+    }
+}
+
+.emu-hub-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--emu-space-2, 8px);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: var(--emu-red, #7D0802);
+    text-transform: uppercase;
+}
+
+.emu-hub-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background-color: var(--emu-red, #7D0802);
+}
+
+.emu-hub-title {
+    font-size: 1.65rem;
+    font-weight: 800;
+    color: var(--emu-text, #000000);
+    margin-bottom: 2px;
+    letter-spacing: -0.02em;
+}
+
+.emu-hub-sub {
+    font-size: 0.875rem;
+    color: var(--emu-text-muted, #666666);
+    margin-bottom: 0;
+}
+
+.emu-group-title {
+    font-size: 1.125rem;
+    font-weight: 700;
+    color: var(--emu-text, #000000);
+}
+
+
+/* Level 1: Hero Card */
+
+.emu-hub-hero-card {
+    position: relative;
+    background: var(--emu-white, #FFFFFF);
+    border: 1px solid var(--emu-border, #A6A6A6);
+    border-radius: var(--emu-radius-lg, 12px);
+    padding: var(--emu-space-5, 20px);
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+@media (min-width: 768px) {
+    .emu-hub-hero-card {
+        padding: var(--emu-space-6, 32px);
+    }
+}
+
+.emu-hub-hero-link {
+    display: block;
+    color: var(--emu-text, #000000) !important;
+}
+
+.emu-hub-hero-kanji {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 7.5rem;
+    font-weight: 800;
+    color: var(--emu-text, #000000);
+    opacity: 0.04;
+    user-select: none;
+    pointer-events: none;
+    font-family: var(--emu-font-jp, "Noto Sans JP", sans-serif);
+}
+
+.emu-hub-hero-badge {
+    display: inline-block;
+    background-color: var(--emu-red-light, #F9EAEA);
+    color: var(--emu-red, #7D0802);
+    font-size: 0.725rem;
+    font-weight: 700;
+    padding: 3px 10px;
+    border-radius: var(--emu-radius-pill, 999px);
+}
+
+.emu-hub-hero-title {
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: var(--emu-text, #000000);
+    letter-spacing: -0.01em;
+    margin-bottom: 4px;
+}
+
+@media (min-width: 768px) {
+    .emu-hub-hero-title {
+        font-size: 1.5rem;
+    }
+}
+
+.emu-hub-hero-desc {
+    font-size: 0.875rem;
+    color: var(--emu-text-muted, #666666);
+    margin-bottom: 0;
+}
+
+
+/* Base Card (Level 2, 3, & 4) */
+
+.emu-hub-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: var(--emu-space-3, 12px);
+    height: 100%;
+    background-color: var(--emu-white, #FFFFFF);
+    border: 1px solid var(--emu-border, #A6A6A6);
+    border-radius: var(--emu-radius-md, 10px);
+    padding: var(--emu-space-4, 18px);
+    text-decoration: none !important;
+    transition: transform 150ms ease, border-color 150ms ease, box-shadow 150ms ease;
+}
+
+
+/* Desktop Styles: Layout Horizontal (Icon di Kiri, Teks di Kanan) */
+
+@media (min-width: 768px) {
+    .emu-hub-card {
+        flex-direction: row;
+        align-items: flex-start;
+        text-align: left;
+        gap: var(--emu-space-3, 16px);
+        padding: var(--emu-space-4, 18px);
+    }
+}
+
+.emu-hub-card:hover {
+    transform: translateY(-3px);
+    border-color: var(--emu-red, #7D0802);
+    box-shadow: 0 4px 12px rgba(125, 8, 2, 0.08);
+}
+
+
+/* Container Wrapper Icon */
+
+.emu-card-icon-wrapper {
+    flex-shrink: 0;
+}
+
+
+/* Content Container */
+
+.emu-card-content {
+    flex-grow: 1;
+}
+
+
+/* Kana Font Display (Hiragana / Katakana) */
+
+.emu-kana-display {
+    font-family: var(--emu-font-jp, "Noto Sans JP", sans-serif);
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--emu-red, #7D0802);
+    background-color: var(--emu-red-light, #F9EAEA);
+    border: 1px solid rgba(125, 8, 2, 0.15);
+    width: 44px;
+    height: 44px;
+    border-radius: var(--emu-radius-sm, 8px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
+}
+
+
+/* Standard Box Icon */
+
+.emu-icon-box {
+    width: 44px;
+    height: 44px;
+    border-radius: var(--emu-radius-sm, 8px);
+    background-color: var(--emu-red-light, #F9EAEA);
+    color: var(--emu-red, #7D0802);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+}
+
+
+/* Card Typography */
+
+.emu-card-title {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--emu-text, #000000);
+    margin-bottom: 4px;
+}
+
+.emu-card-desc {
+    font-size: 0.8rem;
+    line-height: 1.5;
+    color: var(--emu-text-muted, #666666);
+    margin-bottom: 0;
+}

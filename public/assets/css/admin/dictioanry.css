@@ -1,0 +1,51 @@
+/**
+ * Admin Dictionary Styling - EMU Japan
+ * File: public/css/admin/dictionary.css
+ */
+
+.quizzes-container {
+    padding-bottom: 2rem;
+}
+
+
+/* Typography Aksara Jepang */
+
+.japanese-text {
+    font-family: "Noto Sans JP", "Hiragino Kaku Gothic Pro", "Meiryo", sans-serif;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+}
+
+
+/* Search Bar Smooth Transition */
+
+#dictionaryFilterForm input[name="search"] {
+    transition: border-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+#dictionaryFilterForm input[name="search"]:focus {
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.15);
+}
+
+
+/* Table Hover FX */
+
+.table-hover tbody tr {
+    transition: background-color 0.15s ease-in-out;
+}
+
+.table-hover tbody tr:hover {
+    background-color: rgba(13, 110, 253, 0.025);
+}
+
+
+/* Action Icon Buttons */
+
+.btn-icon {
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}

@@ -1,0 +1,41 @@
+/* ==========================================================
+   EMU Japan Web
+   components/badges.css - Status & Level Badges
+   ========================================================== */
+
+.emu-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 4px 10px;
+    border-radius: var(--emu-radius-pill);
+    font-size: 0.75rem;
+    font-weight: 600;
+    line-height: 1;
+    white-space: nowrap;
+}
+
+.emu-badge-red {
+    color: var(--emu-red);
+    background-color: var(--emu-red-light);
+}
+
+.emu-badge-success {
+    color: var(--emu-success);
+    background-color: var(--emu-success-light);
+}
+
+.emu-badge-warning {
+    color: var(--emu-text);
+    background-color: var(--emu-warning-light);
+}
+
+.emu-badge-info {
+    color: var(--emu-info);
+    background-color: var(--emu-info-light);
+}
+
+.emu-badge-neutral {
+    color: var(--emu-text-secondary);
+    background-color: var(--emu-surface-soft);
+}

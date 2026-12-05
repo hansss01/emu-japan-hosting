@@ -1,0 +1,253 @@
+/* =============================================================
+   ADMIN-SIDEBAR.CSS - EMU Japan Operations Redesign
+   Focused solely on Sidebar Component Structure & Styling
+   ============================================================= */
+
+.admin-sidebar {
+    width: var(--admin-sidebar-width, 260px);
+    background-color: var(--admin-sidebar-bg, #0F172A);
+    color: var(--admin-text-light, #94A3B8);
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    overflow-y: auto;
+    overflow-x: hidden;
+    z-index: 1030;
+    transition: var(--admin-transition, all 0.2s cubic-bezier(0.4, 0, 0.2, 1));
+    border-right: 1px solid rgba(255, 255, 255, 0.08);
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* Custom Sidebar Scrollbar */
+
+.admin-sidebar::-webkit-scrollbar {
+    width: 4px;
+}
+
+.admin-sidebar::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.12);
+    border-radius: var(--admin-radius-pill, 9999px);
+}
+
+.admin-sidebar::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.25);
+}
+
+
+/* -------------------------------------------------------------
+   1. Sidebar Brand Header
+   ------------------------------------------------------------- */
+
+.sidebar-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 0 20px;
+    height: var(--admin-header-height, 68px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    white-space: nowrap;
+    flex-shrink: 0;
+    background-color: rgba(0, 0, 0, 0.15);
+}
+
+.sidebar-brand .brand-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: var(--admin-radius-sm, 8px);
+    background: linear-gradient(135deg, var(--admin-primary) 0%, var(--admin-primary-hover) 100%);
+    color: #FFFFFF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: var(--admin-fs-body, 0.875rem);
+    flex-shrink: 0;
+    letter-spacing: -0.02em;
+    box-shadow: 0 4px 12px rgba(157, 11, 3, 0.35);
+}
+
+.sidebar-brand .brand-text strong {
+    display: block;
+    font-size: var(--admin-fs-body, 0.875rem);
+    font-weight: 700;
+    color: #FFFFFF;
+    line-height: 1.2;
+    letter-spacing: 0.02em;
+}
+
+.sidebar-brand .brand-text span {
+    display: block;
+    font-size: var(--admin-fs-xs, 0.75rem);
+    color: var(--admin-text-muted, #64748B);
+    font-weight: 500;
+    margin-top: 2px;
+}
+
+
+/* -------------------------------------------------------------
+   2. Nav Section Titles & Links
+   ------------------------------------------------------------- */
+
+.sidebar-nav {
+    padding: 16px 12px 24px 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    flex: 1;
+}
+
+.nav-section-title {
+    padding: 16px 12px 6px 12px;
+    font-size: var(--admin-fs-xs, 0.75rem);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--admin-text-muted, #64748B);
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.sidebar-nav .nav-link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 14px;
+    text-decoration: none;
+    font-size: var(--admin-fs-body, 0.875rem);
+    font-weight: 500;
+    color: var(--admin-text-light, #94A3B8);
+    position: relative;
+    white-space: nowrap;
+    border-radius: var(--admin-radius-sm, 8px);
+    transition: var(--admin-transition, all 0.2s cubic-bezier(0.4, 0, 0.2, 1));
+}
+
+.sidebar-nav .nav-link i {
+    font-size: 1.15rem;
+    width: 22px;
+    text-align: center;
+    flex-shrink: 0;
+    color: var(--admin-text-muted, #64748B);
+    transition: color 0.2s ease, transform 0.2s ease;
+}
+
+
+/* Hover State */
+
+.sidebar-nav .nav-link:hover {
+    background-color: rgba(255, 255, 255, 0.06);
+    color: #F8FAFC;
+}
+
+.sidebar-nav .nav-link:hover i {
+    color: #F8FAFC;
+    transform: translateX(2px);
+}
+
+
+/* -------------------------------------------------------------
+   3. Active State (EMU Japan Crimson Accent)
+   ------------------------------------------------------------- */
+
+.sidebar-nav .nav-link.active {
+    background: linear-gradient(90deg, rgba(157, 11, 3, 0.22) 0%, rgba(157, 11, 3, 0.06) 100%);
+    color: #FFFFFF;
+    font-weight: 600;
+}
+
+.sidebar-nav .nav-link.active i {
+    color: #FF5A5F;
+    /* Crimson terang untuk visibilitas di background gelap */
+}
+
+
+/* Indikator Garis Merah di Sisi Kiri Menu Aktif */
+
+.sidebar-nav .nav-link.active::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 8px;
+    bottom: 8px;
+    width: 3.5px;
+    background-color: var(--admin-primary, #9d0b03);
+    border-radius: 0 4px 4px 0;
+    box-shadow: 0 0 10px rgba(157, 11, 3, 0.8);
+}
+
+
+/* -------------------------------------------------------------
+   4. Divider & Logout Button
+   ------------------------------------------------------------- */
+
+.nav-divider {
+    height: 1px;
+    background-color: rgba(255, 255, 255, 0.08);
+    margin: 12px 6px;
+}
+
+.sidebar-nav .nav-link-logout {
+    color: var(--admin-danger, #EF4444);
+    margin-top: auto;
+}
+
+.sidebar-nav .nav-link-logout i {
+    color: var(--admin-danger, #EF4444);
+}
+
+.sidebar-nav .nav-link-logout:hover {
+    background-color: var(--admin-danger-bg, #FEF2F2);
+    color: var(--admin-danger, #EF4444);
+}
+
+.sidebar-nav .nav-link-logout:hover i {
+    color: var(--admin-danger, #EF4444);
+}
+
+
+/* -------------------------------------------------------------
+   5. State Collapsed (Desktop)
+   ------------------------------------------------------------- */
+
+.admin-wrapper.is-collapsed .admin-sidebar {
+    width: var(--admin-sidebar-width-collapsed, 72px);
+}
+
+.admin-wrapper.is-collapsed .sidebar-brand {
+    padding: 0;
+    justify-content: center;
+}
+
+.admin-wrapper.is-collapsed .sidebar-brand .brand-text,
+.admin-wrapper.is-collapsed .sidebar-nav .nav-link span,
+.admin-wrapper.is-collapsed .nav-section-title {
+    display: none !important;
+}
+
+.admin-wrapper.is-collapsed .sidebar-nav .nav-link {
+    justify-content: center;
+    padding: 12px 0;
+}
+
+.admin-wrapper.is-collapsed .sidebar-nav .nav-link.active::before {
+    top: 10px;
+    bottom: 10px;
+}
+
+
+/* -------------------------------------------------------------
+   6. Responsive Tablet & Mobile Offcanvas
+   ------------------------------------------------------------- */
+
+@media (max-width: 991.98px) {
+    .admin-sidebar {
+        transform: translateX(-100%);
+        width: var(--admin-sidebar-width, 260px) !important;
+        box-shadow: 0 0 25px rgba(0, 0, 0, 0.5);
+    }
+    .admin-sidebar.show {
+        transform: translateX(0);
+    }
+}

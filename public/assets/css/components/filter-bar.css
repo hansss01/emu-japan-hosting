@@ -1,0 +1,73 @@
+/* ==========================================================
+   EMU JAPAN - UNIVERSAL FILTER BAR COMPONENT STYLESHEET
+   File: public/assets/css/components/filter-bar.css
+   System: EMU Japan Design System v2.3
+   ========================================================== */
+
+
+/* 1. Mobile Chevron Animation */
+
+.emu-filter-bar [aria-expanded="true"] .filter-chevron {
+    transform: rotate(180deg);
+}
+
+.emu-filter-bar .filter-chevron {
+    transition: transform var(--emu-transition-fast, 150ms ease);
+}
+
+
+/* 2. Mobile Icon Box */
+
+.emu-filter-icon-box {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background-color: var(--emu-red-light, #F9EAEA);
+    color: var(--emu-red, #7D0802);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.85rem;
+}
+
+
+/* 3. Filter Group Layout & Spacing */
+
+.filter-group-wrapper {
+    gap: var(--emu-space-2, 8px) !important;
+}
+
+.filter-select-wrapper {
+    width: 100%;
+}
+
+@media (min-width: 576px) {
+    .filter-select-wrapper {
+        width: auto;
+        min-width: 160px;
+    }
+}
+
+
+/* 4. Form Select Custom Styling */
+
+.filter-select-wrapper select {
+    font-size: 0.8125rem;
+    cursor: pointer;
+    height: 38px;
+    border: none !important;
+    outline: none !important;
+    background-color: var(--emu-surface-soft, #F1F3F5);
+    color: var(--emu-text-secondary, #333333);
+    transition: var(--emu-transition-fast, 150ms ease);
+}
+
+.filter-select-wrapper select:hover {
+    background-color: var(--emu-surface-muted, #E2E2E2);
+}
+
+.filter-select-wrapper select:focus {
+    background-color: var(--emu-red-light, #F9EAEA) !important;
+    color: var(--emu-red, #7D0802) !important;
+    box-shadow: none !important;
+}

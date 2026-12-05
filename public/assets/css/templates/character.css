@@ -1,0 +1,208 @@
+/* ============================================================================
+ * MODULE: CHARACTER / KANA (character.css)
+ * EMU Japan - Japanese Learning Reference Interface
+ * ============================================================================ */
+
+:root {
+    --emu-primary: #9d0b03;
+    --emu-primary-light: #FFEBEE;
+    --emu-text-main: #212529;
+    --emu-text-muted: #616161;
+    --emu-border: #DEE2E6;
+    --emu-bg-page: #F7F8FA;
+    --emu-white: #FFFFFF;
+    /* Radius System Hierarchy */
+    --radius-hero: 16px;
+    --radius-card: 12px;
+    --radius-pill: 50rem;
+}
+
+
+/* Base Wrapper */
+
+.character-page-wrapper {
+    background-color: var(--emu-bg-page);
+    min-height: 80vh;
+}
+
+.bg-primary-soft {
+    background-color: var(--emu-primary-light) !important;
+}
+
+.text-primary {
+    color: var(--emu-primary) !important;
+}
+
+
+/* ----------------------------------------------------------------------------
+ * 1. HERO & SEGMENTED CONTROL
+ * ---------------------------------------------------------------------------- */
+
+.character-hero-card {
+    border-radius: var(--radius-hero);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.character-segmented-control {
+    background-color: var(--emu-bg-page);
+    padding: 4px;
+    border-radius: var(--radius-pill);
+    display: inline-flex;
+    align-items: center;
+    gap: 2px;
+}
+
+.character-segmented-control .control-item {
+    padding: 6px 18px;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--emu-text-muted);
+    text-decoration: none;
+    border-radius: var(--radius-pill);
+    transition: all 0.2s ease;
+}
+
+.character-segmented-control .control-item:hover {
+    color: var(--emu-text-main);
+}
+
+.character-segmented-control .control-item.active {
+    background-color: var(--emu-primary);
+    color: var(--emu-white);
+    box-shadow: 0 2px 6px rgba(157, 11, 3, 0.2);
+}
+
+
+/* ----------------------------------------------------------------------------
+ * 2. SECTION HEADING (BARIS / GROUP)
+ * ---------------------------------------------------------------------------- */
+
+.character-group-item {
+    margin-bottom: 28px;
+}
+
+.group-header {
+    border-color: var(--emu-border) !important;
+}
+
+.group-title {
+    font-size: 1.125rem;
+    /* ~18px */
+    font-weight: 700;
+    color: var(--emu-text-main);
+}
+
+.group-subtitle {
+    font-size: 0.75rem;
+    /* ~12px */
+    font-weight: 400;
+    letter-spacing: 0.5px;
+    color: var(--emu-text-muted);
+}
+
+
+/* ----------------------------------------------------------------------------
+ * 3. LIGHTWEIGHT CHARACTER GRID & CARDS
+ * ---------------------------------------------------------------------------- */
+
+.character-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.character-card {
+    position: relative;
+    background: var(--emu-white);
+    border: 1px solid var(--emu-border);
+    border-radius: var(--radius-card);
+    min-height: 96px;
+    padding: 12px 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    cursor: pointer;
+    box-shadow: none;
+    user-select: none;
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+
+/* Typography Karakter & Romaji */
+
+.character-card .char-jp {
+    font-size: 2rem;
+    /* 32px */
+    font-weight: 600;
+    color: var(--emu-text-main);
+    line-height: 1.1;
+    font-family: "Noto Sans JP", "Hiragino Sans", "Meiryo", sans-serif;
+}
+
+.character-card .char-romaji {
+    font-size: 0.8125rem;
+    /* ~13px */
+    font-weight: 500;
+    color: var(--emu-text-muted);
+    margin-top: 4px;
+}
+
+
+/* Icon Audio Affordance (Muncul Saat Hover) */
+
+.character-card .char-audio-icon {
+    position: absolute;
+    top: 6px;
+    right: 8px;
+    font-size: 0.75rem;
+    color: var(--emu-primary);
+    opacity: 0;
+    transition: opacity 0.2s ease;
+}
+
+
+/* Hover & Active States (Ringan, Tanpa Transform Besar) */
+
+.character-card:hover {
+    border-color: var(--emu-primary);
+    background-color: var(--emu-primary-light);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(157, 11, 3, 0.08);
+}
+
+.character-card:hover .char-audio-icon {
+    opacity: 0.8;
+}
+
+.character-card:active {
+    transform: translateY(0) scale(0.98);
+}
+
+
+/* ----------------------------------------------------------------------------
+ * 4. RESPONSIVE DESIGN (ALWAYS 5 COLUMNS MOBILE SAFE)
+ * ---------------------------------------------------------------------------- */
+
+@media (max-width: 575.98px) {
+    .character-grid {
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+        gap: 8px;
+    }
+    .character-card {
+        min-height: 84px;
+        padding: 8px 4px;
+        border-radius: 10px;
+    }
+    .character-card .char-jp {
+        font-size: 1.5rem;
+        /* ~24px di HP agar tidak meluap */
+    }
+    .character-card .char-romaji {
+        font-size: 0.75rem;
+    }
+    .group-title {
+        font-size: 1rem;
+    }
+}

@@ -1,0 +1,328 @@
+/* ==========================================================================
+   HERO SHOWCASE COMPONENT STYLES (MATTE GLASSMORPHISM - EMU JAPAN)
+   ========================================================================== */
+
+:root {
+    --emu-hero-bg: var(--emu-red, #7D0802);
+    --emu-hero-text: #FFFFFF;
+    --emu-hero-text-muted: rgba(255, 255, 255, 0.75);
+    --emu-hero-glass-border: rgba(255, 255, 255, 0.18);
+}
+
+.hero-showcase-section {
+    overflow: hidden;
+}
+
+.hero-title {
+    font-size: 2.25rem;
+    font-weight: 800;
+    line-height: 1.25;
+    color: var(--emu-hero-text);
+}
+
+.hero-title .text-subtle {
+    font-weight: 400;
+    color: rgba(255, 255, 255, 0.82);
+}
+
+.hero-subtitle {
+    max-width: 580px;
+    font-size: 0.95rem;
+    color: var(--emu-hero-text-muted);
+}
+
+.hero-welcome-badge {
+    font-size: 0.825rem;
+    padding: 0.35rem 0.85rem;
+    background: rgba(255, 255, 255, 0.12);
+    color: #FFFFFF;
+    border-radius: var(--emu-radius-pill, 999px);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+}
+
+
+/* ==========================================================================
+   NAVIGATION LAYOUT & BUTTONS
+   ========================================================================== */
+
+.hero-carousel-wrapper {
+    display: grid;
+    grid-template-columns: 40px minmax(0, 1fr) 40px;
+    gap: 12px;
+    align-items: center;
+}
+
+.carousel-nav-btn {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid var(--emu-hero-glass-border);
+    background: rgba(255, 255, 255, 0.12);
+    color: #FFFFFF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    z-index: 5;
+}
+
+.carousel-nav-btn:hover {
+    background: rgba(255, 255, 255, 0.22);
+    color: #FFFFFF;
+    border-color: rgba(255, 255, 255, 0.35);
+}
+
+
+/* ==========================================================================
+   TRACK CONTAINER
+   ========================================================================== */
+
+.carousel-track-container {
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    padding: 10px 4px;
+    width: 100%;
+}
+
+.carousel-track-container::-webkit-scrollbar {
+    display: none;
+}
+
+.carousel-track {
+    display: flex;
+    gap: 12px;
+    width: max-content;
+}
+
+
+/* ==========================================================================
+   CAROUSEL CARDS (MATTE GLASS STATE)
+   ========================================================================== */
+
+
+/* State Normal (Unselected) */
+
+.carousel-card {
+    min-width: 135px;
+    padding: 12px 14px;
+    background: rgba(255, 255, 255, 0.08) !important;
+    border: 1px solid rgba(255, 255, 255, 0.15) !important;
+    border-radius: 12px;
+    cursor: pointer;
+    text-align: center;
+    position: relative;
+    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    user-select: none;
+    flex-shrink: 0;
+    scroll-snap-align: center;
+    color: #FFFFFF !important;
+}
+
+.carousel-card .card-icon {
+    font-size: 1.25rem;
+    color: #FFFFFF !important;
+    margin-bottom: 4px;
+    transition: color 0.25s ease;
+}
+
+.carousel-card .card-module-title {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #FFFFFF !important;
+}
+
+.carousel-card .card-module-sub {
+    font-size: 0.725rem;
+    color: var(--emu-hero-text-muted) !important;
+}
+
+.carousel-card .active-indicator {
+    position: absolute;
+    bottom: -1px;
+    left: 50%;
+    transform: translateX(-50%) scaleX(0);
+    width: 36px;
+    height: 3px;
+    background: #FFFFFF !important;
+    border-radius: 3px 3px 0 0;
+    transition: transform 0.25s ease;
+}
+
+
+/* Hover State */
+
+.carousel-card:hover {
+    background: rgba(255, 255, 255, 0.14) !important;
+    border-color: rgba(255, 255, 255, 0.28) !important;
+}
+
+
+/* Active Card State (Matte Frosted Glass Soft) */
+
+.carousel-card.active {
+    background: rgba(255, 255, 255, 0.18) !important;
+    border-color: rgba(255, 255, 255, 0.35) !important;
+    transform: translateY(-2px);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.2);
+}
+
+.carousel-card.active .card-icon {
+    color: #FFFFFF !important;
+}
+
+.carousel-card.active .active-indicator {
+    transform: translateX(-50%) scaleX(1);
+}
+
+
+/* ==========================================================================
+   PREVIEW PANEL - MATTE GLASS EFFECT (TIDAK TERLALU TERANG / SILAU)
+   ========================================================================== */
+
+.preview-panel-wrapper {
+    position: relative;
+    min-height: 220px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.preview-panel {
+    display: none !important;
+    opacity: 0;
+    transform: translateY(6px);
+    transition: opacity 0.25s ease, transform 0.25s ease;
+    height: 100%;
+}
+
+.preview-panel.active {
+    display: block !important;
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* Kaca Utama Panel (Soft Matte Backdrop) */
+
+.preview-card,
+.emu-glass-card {
+    height: 100%;
+    min-height: 220px;
+    background: rgba(255, 255, 255, 0.10) !important;
+    backdrop-filter: blur(16px) !important;
+    -webkit-backdrop-filter: blur(16px) !important;
+    border: 1px solid rgba(255, 255, 255, 0.18) !important;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15), inset 0 1px 1px rgba(255, 255, 255, 0.2) !important;
+}
+
+
+/* Inner Box Kanan Preview (Matte Tint Darker Glass) */
+
+.preview-visual-box,
+.emu-glass-inner {
+    min-height: 140px;
+    background: rgba(0, 0, 0, 0.15) !important;
+    backdrop-filter: blur(10px) !important;
+    -webkit-backdrop-filter: blur(10px) !important;
+    border: 1px solid rgba(255, 255, 255, 0.12) !important;
+    box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.18) !important;
+}
+
+
+/* Button CTA di Dalam Panel */
+
+.btn-emu-primary,
+.hero-panel-btn {
+    background-color: #FFFFFF !important;
+    color: var(--emu-red, #7D0802) !important;
+    border: none !important;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.btn-emu-primary:hover,
+.hero-panel-btn:hover {
+    background-color: rgba(255, 255, 255, 0.92) !important;
+    transform: translateY(-1px);
+}
+
+
+/* Badges & Indicators */
+
+.hero-progress-wrapper .progress-counter {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: rgba(255, 255, 255, 0.85) !important;
+}
+
+.hero-progress-wrapper .progress-track {
+    flex: 1;
+    height: 4px;
+    background: rgba(255, 255, 255, 0.18) !important;
+    border-radius: 2px;
+    overflow: hidden;
+}
+
+.hero-progress-wrapper .progress-bar-fill {
+    height: 100%;
+    background: #FFFFFF !important;
+    transition: width 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.bg-danger-soft,
+.hero-panel-badge {
+    background-color: rgba(255, 255, 255, 0.15) !important;
+    color: #FFFFFF !important;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+
+/* ==========================================================
+   HERO WELCOME BADGE (CLEAN & SIMPLE)
+   ========================================================== */
+
+.hero-welcome-badge {
+    display: inline-block;
+    padding: 4px 14px;
+    font-size: 0.85rem;
+    color: #FFFFFF;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 999px;
+    letter-spacing: 0.01em;
+}
+
+.hero-welcome-badge strong {
+    font-weight: 700;
+}
+
+
+/* Responsive Breakpoints */
+
+@media (max-width: 991.98px) {
+    .preview-panel-wrapper {
+        min-height: auto;
+    }
+    .preview-card {
+        min-height: auto;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .hero-title {
+        font-size: 1.75rem;
+    }
+    .hero-carousel-wrapper {
+        grid-template-columns: 32px minmax(0, 1fr) 32px;
+        gap: 8px;
+    }
+    .carousel-nav-btn {
+        width: 32px;
+        height: 32px;
+    }
+}

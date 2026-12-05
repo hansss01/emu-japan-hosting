@@ -1,0 +1,38 @@
+/* ==========================================================
+   EMU Japan Web
+   components/cards.css - Universal Card Component
+   ========================================================== */
+
+.emu-card {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--emu-white);
+    border: 1px solid var(--emu-border);
+    border-radius: var(--emu-radius-md);
+    box-shadow: var(--emu-shadow-sm);
+    overflow: hidden;
+    transition: var(--emu-transition);
+}
+
+.emu-card-hover:hover {
+    box-shadow: var(--emu-shadow-md);
+    border-color: var(--emu-border-strong);
+    transform: translateY(-2px);
+}
+
+.emu-card-header {
+    padding: var(--emu-space-4, 16px) var(--emu-space-5, 24px);
+    background-color: var(--emu-white);
+    border-bottom: 1px solid var(--emu-border-light);
+}
+
+.emu-card-body {
+    padding: var(--emu-space-5, 24px);
+    flex: 1 1 auto;
+}
+
+.emu-card-footer {
+    padding: var(--emu-space-3, 12px) var(--emu-space-5, 24px);
+    background-color: var(--emu-white);
+    border-top: 1px solid var(--emu-border-light);
+}

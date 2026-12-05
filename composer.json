@@ -1,0 +1,13 @@
+{
+    "require": {
+        "php": ">=8.1",
+        "google/apiclient": "^2.19",
+        "resend/resend-php": "^1.7"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/",
+            "Core\\": "core/"
+        }
+    }
+}

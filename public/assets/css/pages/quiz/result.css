@@ -1,0 +1,73 @@
+/* =====================================================
+   QUIZ RESULT / REVIEW PAGE STYLES
+===================================================== */
+
+
+/* Penyesuaian khusus teks progress soal: Center dan tidak bold */
+
+.question-progress {
+    text-align: center;
+    font-weight: normal !important;
+}
+
+.question-progress span {
+    font-weight: normal !important;
+}
+
+
+/* Penyesuaian Indikator Nomor Sidebar pada Halaman Review (Aktif, Benar, Salah) */
+
+.question-number.active {
+    background-color: #9d0b03 !important;
+    color: #ffffff !important;
+    border: 2px solid #5a0400 !important;
+}
+
+.question-number.active.correct {
+    background-color: #16a34a !important;
+    color: #ffffff !important;
+    border: 2px solid #14532d !important;
+}
+
+.question-number.active.wrong {
+    background-color: #dc2626 !important;
+    color: #ffffff !important;
+    border: 2px solid #7f1d1d !important;
+}
+
+.question-number.correct {
+    background-color: #16a34a !important;
+    color: #ffffff !important;
+    border-color: #16a34a !important;
+}
+
+.question-number.wrong {
+    background-color: #dc2626 !important;
+    color: #ffffff !important;
+    border-color: #dc2626 !important;
+}
+
+
+/* Styling Pilihan Jawaban di Mode Review */
+
+.option-label.correct {
+    background-color: #f0fdf4 !important;
+    border-color: #bbf7d0 !important;
+    color: #166534 !important;
+}
+
+.option-label.correct .option-letter {
+    background-color: #16a34a !important;
+    color: #ffffff !important;
+}
+
+.option-label.wrong {
+    background-color: #fef2f2 !important;
+    border-color: #fecaca !important;
+    color: #991b1b !important;
+}
+
+.option-label.wrong .option-letter {
+    background-color: #dc2626 !important;
+    color: #ffffff !important;
+}

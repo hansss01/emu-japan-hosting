@@ -1,0 +1,65 @@
+/* ==========================================================
+   EMU Japan Web
+   components/modal.css - Dialog & Pop-up System
+   ========================================================== */
+
+.emu-modal-backdrop {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1050;
+    padding: var(--emu-space-4, 16px);
+}
+
+.emu-modal {
+    width: 100%;
+    max-width: 500px;
+    background-color: var(--emu-white);
+    border-radius: var(--emu-radius-lg);
+    box-shadow: var(--emu-shadow-md);
+    overflow: hidden;
+    animation: emuModalFadeIn 0.2s ease-out;
+}
+
+.emu-modal-header {
+    padding: 16px 20px;
+    border-bottom: 1px solid var(--emu-border-light);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.emu-modal-title {
+    font-size: 1.125rem;
+    font-weight: 700;
+    margin: 0;
+}
+
+.emu-modal-body {
+    padding: 20px;
+}
+
+.emu-modal-footer {
+    padding: 14px 20px;
+    border-top: 1px solid var(--emu-border-light);
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+}
+
+@keyframes emuModalFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

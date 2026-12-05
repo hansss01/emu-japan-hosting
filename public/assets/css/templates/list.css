@@ -1,0 +1,140 @@
+.page-header {
+    padding: 70px 0 30px;
+}
+
+.page-header h1 {
+    font-weight: 700;
+    color: var(--primary);
+}
+
+.page-header p {
+    color: var(--text-light);
+    max-width: 650px;
+}
+
+.materials-header h2 {
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.materials-header p {
+    color: #888;
+    margin: 0;
+}
+
+.material-category {
+    background: #fff;
+    border-radius: 18px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, .08);
+    overflow: hidden;
+}
+
+.category-header {
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    background: #fff;
+    transition: .25s;
+}
+
+.category-header:hover {
+    background: #f8f8f8;
+}
+
+.category-header h4 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 700;
+    color: #9d0b03;
+}
+
+.category-header small {
+    color: #888;
+}
+
+.lesson-list {
+    padding: 0 20px 20px;
+}
+
+.lesson-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 0;
+    border-bottom: 1px solid #ececec;
+    text-decoration: none;
+    color: #333;
+    transition: .2s;
+}
+
+.lesson-item:last-child {
+    border: none;
+}
+
+.lesson-item:hover {
+    padding-left: 10px;
+    color: #9d0b03;
+}
+
+.lesson-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.lesson-status {
+    font-size: 22px;
+    color: #bbb;
+}
+
+.progress {
+    height: 18px;
+    border-radius: 20px;
+}
+
+.progress-bar {
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.category-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.category-title i {
+    margin-right: 10px;
+    color: #9d0b03;
+}
+
+.category-progress {
+    height: 10px;
+    border-radius: 20px;
+    margin-bottom: 18px;
+}
+
+.lesson-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px;
+    border-radius: 10px;
+    text-decoration: none;
+    color: #333;
+    transition: .2s;
+}
+
+.lesson-row:hover {
+    background: #f8f8f8;
+    padding-left: 20px;
+}
+
+.lesson-row i:first-child {
+    margin-right: 12px;
+}

@@ -1,0 +1,38 @@
+/* ==========================================================
+   EMU Japan Web
+   components/breadcrumbs.css - Navigation Breadcrumb
+   ========================================================== */
+
+.emu-breadcrumb {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--emu-space-2, 8px);
+    margin-bottom: var(--emu-space-4, 16px);
+    font-size: 0.8125rem;
+}
+
+.emu-breadcrumb-item {
+    display: inline-flex;
+    align-items: center;
+    color: var(--emu-text-muted);
+}
+
+.emu-breadcrumb-item a {
+    color: var(--emu-text-secondary);
+    transition: var(--emu-transition-fast);
+}
+
+.emu-breadcrumb-item a:hover {
+    color: var(--emu-red);
+}
+
+.emu-breadcrumb-item.active {
+    color: var(--emu-text);
+    font-weight: 600;
+}
+
+.emu-breadcrumb-separator {
+    color: var(--emu-text-disabled);
+    font-size: 0.75rem;
+}

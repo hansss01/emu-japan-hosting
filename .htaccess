@@ -1,0 +1,47 @@
+Options -Indexes -MultiViews
+
+<IfModule mod_rewrite.c>
+
+    RewriteEngine On
+
+    # --------------------------------------------------------
+    # FORCE HTTPS
+    # --------------------------------------------------------
+    RewriteCond %{HTTP_HOST} !^(localhost|127\.0\.0\.1)(:[0-9]+)?$ [NC]
+    RewriteCond %{HTTPS} !=on
+    RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+    # --------------------------------------------------------
+    # BLOKIR FOLDER SISTEM (Vendor dikeluarkan agar Google API dapat diakses)
+    # --------------------------------------------------------
+    RewriteRule ^(app|config|core|layouts|routes|test)(/|$) - [F,L,NC]
+
+    # --------------------------------------------------------
+    # FILE ASSET DARI FOLDER PUBLIC
+    # --------------------------------------------------------
+    RewriteRule ^assets/(.*)$ public/assets/$1 [L]
+    RewriteRule ^uploads/(.*)$ public/uploads/$1 [L]
+
+    # --------------------------------------------------------
+    # JIKA FILE/FOLDER ADA DI ROOT, BIARKAN
+    # --------------------------------------------------------
+    RewriteCond %{REQUEST_FILENAME} -f [OR]
+    RewriteCond %{REQUEST_FILENAME} -d
+    RewriteRule ^ - [L]
+
+    # --------------------------------------------------------
+    # ROUTER UTAMA
+    # Semua halaman dialihkan ke public/index.php
+    # --------------------------------------------------------
+    RewriteRule ^ public/index.php [QSA,L]
+
+</IfModule>
+
+# ============================================================
+# ENCODING & PROTEKSI FILE
+# ============================================================
+AddDefaultCharset UTF-8
+
+<FilesMatch "^\.|(\.env|\.log|\.sql|\.bak|\.config|\.zip)$">
+    Require all denied
+</FilesMatch>

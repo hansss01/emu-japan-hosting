@@ -1,0 +1,195 @@
+/**
+ * File: assets/css/how-to/detail.css
+ * High-Comfort Reading Experience for How-To Articles
+ */
+
+.how-to-detail-section {
+    position: relative;
+    background-color: var(--bg, #F7F8FA);
+    min-height: 85vh;
+}
+
+.extra-small {
+    font-size: 0.75rem;
+}
+
+.line-clamp-2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+
+/* BACK BUTTON HOVER */
+
+.how-to-back-btn {
+    transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.how-to-back-btn:hover {
+    color: var(--primary, #E53935) !important;
+    transform: translateX(-3px);
+}
+
+
+/* TYPOGRAPHY DARI HEADER ARTIKEL */
+
+.how-to-detail-title {
+    font-size: 2.25rem;
+    font-weight: 800;
+    line-height: 1.3;
+    letter-spacing: -0.02em;
+}
+
+.how-to-detail-description {
+    font-size: 1.05rem;
+    line-height: 1.6;
+}
+
+
+/* ============================================================
+   RICH CONTENT TYPOGRAPHY (PEMBACAAN HIGH COMFORT)
+   ============================================================ */
+
+.how-to-content {
+    font-size: 1.05rem;
+    line-height: 1.95;
+    color: #334155;
+    /* Slate-700 untuk kontras membaca yang empuk */
+}
+
+.how-to-content h2,
+.how-to-content h3 {
+    font-weight: 800;
+    color: #0F172A;
+    margin-top: 2rem;
+    margin-bottom: 0.85rem;
+    letter-spacing: -0.01em;
+}
+
+.how-to-content h2 {
+    font-size: 1.5rem;
+    padding-bottom: 0.4rem;
+    border-bottom: 2px solid #F1F5F9;
+}
+
+.how-to-content h3 {
+    font-size: 1.25rem;
+}
+
+.how-to-content p {
+    margin-bottom: 1.25rem;
+}
+
+.how-to-content code {
+    background-color: #F1F5F9;
+    color: var(--primary, #E53935);
+    padding: 0.2rem 0.4rem;
+    border-radius: 6px;
+    font-size: 0.9em;
+    font-family: monospace;
+}
+
+.how-to-content img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 16px;
+    margin: 1.5rem 0;
+    border: 1px solid var(--border, #E5E7EB);
+}
+
+.how-to-content table {
+    width: 100%;
+    margin: 1.5rem 0;
+    border-collapse: separate;
+    border-spacing: 0;
+    border: 1px solid var(--border, #E5E7EB);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.how-to-content table th {
+    background-color: #F8FAFC;
+    color: #0F172A;
+    font-weight: 700;
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid var(--border, #E5E7EB);
+}
+
+.how-to-content table td {
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid #F1F5F9;
+}
+
+.how-to-content table tr:last-child td {
+    border-bottom: none;
+}
+
+.how-to-content blockquote {
+    border-left: 4px solid var(--primary, #E53935);
+    background-color: #FEF2F2;
+    padding: 1rem 1.25rem;
+    border-radius: 0 12px 12px 0;
+    margin: 1.5rem 0;
+    color: #991B1B;
+}
+
+
+/* COMPLETE BOX BADGE */
+
+.complete-icon-badge {
+    width: 54px;
+    height: 54px;
+    border-radius: 50%;
+    background-color: var(--bg, #F7F8FA);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* NAVIGATION CARDS (PREV & NEXT) */
+
+.how-to-nav-card {
+    background-color: var(--white, #FFFFFF) !important;
+    border: 1px solid var(--border, #E5E7EB) !important;
+    transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.how-to-nav-card:hover {
+    border-color: var(--primary, #E53935) !important;
+    box-shadow: 0 8px 20px rgba(229, 57, 53, 0.08) !important;
+    transform: translateY(-2px);
+}
+
+
+/* MINI ROADMAP SIDEBAR */
+
+.mini-roadmap-item {
+    background-color: var(--bg, #F7F8FA);
+    border: 1px solid transparent;
+}
+
+.mini-roadmap-item:hover {
+    background-color: #FEF2F2;
+    border-color: #FECACA;
+}
+
+.mini-roadmap-item.active {
+    background-color: #FEF2F2 !important;
+    border-color: #FECACA !important;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+    .how-to-detail-title {
+        font-size: 1.75rem;
+    }
+    .how-to-content {
+        font-size: 0.98rem;
+        line-height: 1.8;
+    }
+}

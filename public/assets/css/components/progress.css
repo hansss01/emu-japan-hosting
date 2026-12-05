@@ -1,0 +1,37 @@
+/* ==========================================================
+   EMU Japan Web
+   components/progress.css - Progress Bar System
+   ========================================================== */
+
+.emu-progress {
+    width: 100%;
+    height: 6px;
+    background-color: var(--emu-surface-soft);
+    border-radius: var(--emu-radius-pill);
+    overflow: hidden;
+}
+
+.emu-progress-bar {
+    height: 100%;
+    background-color: var(--emu-red);
+    border-radius: inherit;
+    transition: width var(--emu-transition);
+}
+
+
+/* Variasi Warna Progress */
+
+.emu-progress-success .emu-progress-bar {
+    background-color: var(--emu-success);
+}
+
+
+/* Variasi Ukuran Height */
+
+.emu-progress-sm {
+    height: 4px;
+}
+
+.emu-progress-lg {
+    height: 10px;
+}

@@ -1,0 +1,319 @@
+/* ==========================================================
+   EMU JAPAN - CREATIVE GLASS & MATTE ABOUT STYLESHEET
+   File: public/assets/css/pages/about.css
+   ========================================================== */
+
+
+/* 1. Hero & Banner Creative Backdrop */
+
+.emu-about-hero-creative {
+    background: linear-gradient(135deg, rgba(125, 8, 2, 0.04) 0%, rgba(255, 255, 255, 0.95) 50%, rgba(249, 234, 234, 0.6) 100%);
+    border: 1px solid rgba(125, 8, 2, 0.15);
+    border-radius: var(--emu-radius-lg, 16px);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    box-shadow: 0 8px 24px rgba(125, 8, 2, 0.05), inset 0 1px 0 rgba(255, 255, 255, 0.8);
+}
+
+.hero-bg-glow {
+    position: absolute;
+    top: -50px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 300px;
+    height: 150px;
+    background: radial-gradient(circle, rgba(125, 8, 2, 0.15) 0%, rgba(255, 255, 255, 0) 70%);
+    filter: blur(20px);
+    pointer-events: none;
+}
+
+
+/* 2. Matte Card Surface */
+
+.emu-matte-card {
+    background-color: var(--emu-white, #FFFFFF);
+    border: 1px solid var(--emu-border-light, #E0E0E0);
+    border-radius: var(--emu-radius-lg, 16px);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.03);
+}
+
+
+/* 3. Glassmorphism Box Components */
+
+.emu-glass-box-featured {
+    background: rgba(249, 234, 234, 0.4);
+    border: 1px solid rgba(125, 8, 2, 0.18);
+    border-radius: var(--emu-radius-md, 12px);
+    backdrop-filter: blur(8px);
+}
+
+.emu-glass-card-interactive {
+    height: 100%;
+    background: rgba(255, 255, 255, 0.8);
+    border: 1px solid var(--emu-border-light, #E0E0E0);
+    border-radius: var(--emu-radius-md, 12px);
+    padding: var(--emu-space-4, 16px);
+    backdrop-filter: blur(6px);
+    transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+}
+
+.emu-glass-card-interactive:hover {
+    transform: translateY(-3px);
+    border-color: var(--emu-red, #7D0802);
+    box-shadow: 0 8px 20px rgba(125, 8, 2, 0.08);
+    background: #FFFFFF;
+}
+
+
+/* 4. Stat Box Creative Accent */
+
+.emu-stat-box-creative {
+    background: linear-gradient(180deg, #FFFFFF 0%, #FAF8F6 100%);
+    border: 1px solid var(--emu-border-light, #E0E0E0);
+    border-radius: var(--emu-radius-md, 12px);
+    padding: var(--emu-space-3, 14px) var(--emu-space-4, 16px);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.02);
+    transition: transform 150ms ease;
+}
+
+.emu-stat-box-creative:hover {
+    transform: translateY(-2px);
+    border-color: rgba(125, 8, 2, 0.3);
+}
+
+.emu-stat-number {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--emu-red, #7D0802);
+    letter-spacing: -0.01em;
+}
+
+.emu-stat-label {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--emu-text-muted, #666666);
+}
+
+
+/* 5. Flow Box & Social Cards */
+
+.emu-flow-glass-box {
+    background: #FFFFFF;
+    border: 1px solid var(--emu-border-light, #E0E0E0);
+    border-radius: var(--emu-radius-md, 12px);
+    padding: var(--emu-space-3, 12px);
+    height: 100%;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
+}
+
+.emu-social-glass-card {
+    background: rgba(255, 255, 255, 0.9);
+    border: 1px solid var(--emu-border-light, #E0E0E0);
+    border-radius: var(--emu-radius-md, 12px);
+    padding: var(--emu-space-3, 12px) var(--emu-space-4, 16px);
+    height: 100%;
+    transition: border-color 150ms ease, transform 150ms ease;
+}
+
+.emu-social-glass-card:hover {
+    border-color: var(--emu-red, #7D0802);
+    transform: translateY(-2px);
+}
+
+
+/* 6. Custom Icon Glass Box */
+
+.emu-icon-glass {
+    width: 44px;
+    height: 44px;
+    border-radius: 10px;
+    background: var(--emu-red-light, #F9EAEA);
+    border: 1px solid rgba(125, 8, 2, 0.15);
+    color: var(--emu-red, #7D0802);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+}
+
+
+/* 7. Badges & Typography */
+
+.emu-about-pill-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: var(--emu-red-light, #F9EAEA);
+    border: 1px solid rgba(125, 8, 2, 0.18);
+    color: var(--emu-red, #7D0802);
+    font-size: 0.725rem;
+    font-weight: 700;
+    padding: 3px 12px;
+    border-radius: 999px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.pulse-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background-color: var(--emu-red, #7D0802);
+}
+
+.emu-hero-title {
+    font-size: 1.85rem;
+    font-weight: 800;
+    color: var(--emu-text, #000000);
+    line-height: 1.25;
+    letter-spacing: -0.02em;
+}
+
+.emu-hero-sub {
+    font-size: 0.925rem;
+    color: var(--emu-text-muted, #666666);
+    max-width: 620px;
+    line-height: 1.6;
+}
+
+.emu-section-title {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--emu-text, #000000);
+    letter-spacing: -0.01em;
+}
+
+.emu-section-subtitle {
+    font-size: 0.85rem;
+    color: var(--emu-text-muted, #666666);
+}
+
+.emu-section-text {
+    font-size: 0.875rem;
+    line-height: 1.65;
+    color: var(--emu-text-muted, #666666);
+}
+
+.emu-cta-quote {
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: var(--emu-text, #000000);
+    line-height: 1.35;
+}
+
+.emu-feature-box-title {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--emu-text, #000000);
+}
+
+.emu-feature-box-sub {
+    font-size: 0.75rem;
+    color: var(--emu-text-muted, #666666);
+}
+
+.emu-feature-box-desc {
+    font-size: 0.825rem;
+    line-height: 1.5;
+    color: var(--emu-text-muted, #666666);
+}
+
+.emu-grid-card-title {
+    font-size: 0.925rem;
+    font-weight: 700;
+    color: var(--emu-text, #000000);
+}
+
+.emu-grid-card-desc {
+    font-size: 0.78rem;
+    line-height: 1.45;
+    color: var(--emu-text-muted, #666666);
+}
+
+.emu-flow-title {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--emu-text, #000000);
+}
+
+.emu-flow-sub {
+    font-size: 0.7rem;
+    color: var(--emu-text-muted, #666666);
+}
+
+.emu-social-card-title {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--emu-text, #000000);
+}
+
+.emu-social-card-desc {
+    font-size: 0.75rem;
+    color: var(--emu-text-muted, #666666);
+}
+
+
+/* 8. Buttons */
+
+.btn-emu-glass-red {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 0.6rem 1.4rem;
+    background-color: var(--emu-red, #7D0802);
+    color: #FFFFFF !important;
+    font-weight: 700;
+    font-size: 0.875rem;
+    border-radius: 999px;
+    text-decoration: none !important;
+    box-shadow: 0 4px 12px rgba(125, 8, 2, 0.2);
+    transition: background-color 150ms ease, transform 150ms ease;
+}
+
+.btn-emu-glass-red:hover {
+    background-color: #630601;
+    transform: translateY(-1px);
+}
+
+.btn-emu-glass-dark {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 0.6rem 1.4rem;
+    background-color: #FFFFFF;
+    color: var(--emu-text, #000000) !important;
+    border: 1px solid var(--emu-border, #A6A6A6);
+    font-weight: 700;
+    font-size: 0.875rem;
+    border-radius: 999px;
+    text-decoration: none !important;
+    transition: background-color 150ms ease, border-color 150ms ease, transform 150ms ease;
+}
+
+.btn-emu-glass-dark:hover {
+    background-color: var(--emu-bg, #F8F9FA);
+    border-color: var(--emu-red, #7D0802);
+    transform: translateY(-1px);
+}
+
+.btn-emu-pill-action {
+    display: inline-block;
+    padding: 3px 12px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--emu-red, #7D0802) !important;
+    background: var(--emu-red-light, #F9EAEA);
+    border: 1px solid rgba(125, 8, 2, 0.2);
+    border-radius: 999px;
+    text-decoration: none !important;
+    transition: background-color 150ms ease, color 150ms ease;
+}
+
+.btn-emu-pill-action:hover {
+    background-color: var(--emu-red, #7D0802);
+    color: #FFFFFF !important;
+}

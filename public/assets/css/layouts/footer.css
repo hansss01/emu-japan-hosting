@@ -1,0 +1,122 @@
+/* ==========================================================
+   EMU Japan Web - Footer Stylesheet
+   File: public/assets/css/layouts/footer.css
+========================================================== */
+
+.app-footer {
+    background-color: var(--emu-white, #FFFFFF);
+    border-top: 1px solid var(--emu-border-light, #E0E0E0);
+    padding-top: var(--emu-space-7, 48px);
+    padding-bottom: var(--emu-space-5, 24px);
+    color: var(--emu-text, #000000);
+}
+
+.footer-brand .brand-text {
+    color: var(--emu-text, #000000);
+    letter-spacing: -0.02em;
+}
+
+.footer-about-text {
+    color: var(--emu-text-muted, #666666);
+    font-size: 0.875rem;
+    /* 14px */
+    line-height: 1.6;
+}
+
+.footer-contact-link {
+    color: var(--emu-text-muted, #666666);
+    font-size: 0.875rem;
+    transition: color var(--emu-transition-fast, 150ms ease);
+}
+
+.footer-contact-link:hover {
+    color: var(--emu-red, #7D0802);
+}
+
+.footer-contact-icon {
+    color: var(--emu-red, #7D0802);
+}
+
+.footer-title {
+    color: var(--emu-text, #000000);
+    font-size: 0.938rem;
+    /* 15px */
+    letter-spacing: -0.01em;
+}
+
+.footer-link {
+    color: var(--emu-text-muted, #666666);
+    font-size: 0.875rem;
+    text-decoration: none;
+    transition: color var(--emu-transition-fast, 150ms ease);
+}
+
+.footer-link:hover {
+    color: var(--emu-red, #7D0802);
+}
+
+.footer-list-icon {
+    color: var(--emu-text-muted, #666666);
+    transition: color var(--emu-transition-fast, 150ms ease);
+}
+
+.footer-link:hover .footer-list-icon {
+    color: var(--emu-red, #7D0802);
+}
+
+
+/* --- MONOCHROME SOCIAL MEDIA BUTTONS (BLACK TO RED ON HOVER) --- */
+
+.social-icon-btn {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: var(--emu-surface-soft, #F1F3F5);
+    border: 1px solid var(--emu-border-light, #E0E0E0);
+    color: var(--emu-text, #000000);
+    /* Monokrom Hitam */
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-size: 1.1rem;
+    transition: all var(--emu-transition-fast, 150ms ease);
+}
+
+
+/* Hover State: Merah Brand dengan Icon Putih */
+
+.social-icon-btn:hover {
+    background-color: var(--emu-red, #7D0802);
+    border-color: var(--emu-red, #7D0802);
+    color: var(--emu-white, #FFFFFF) !important;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(125, 8, 2, 0.2);
+}
+
+.social-icon-btn i {
+    color: inherit !important;
+    /* Paksa icon mengikuti warna parent button */
+}
+
+
+/* Divider & Copyright */
+
+.footer-divider {
+    border-color: var(--emu-border-light, #E0E0E0) !important;
+    opacity: 0.8;
+}
+
+.footer-copyright {
+    color: var(--emu-text-muted, #666666);
+}
+
+.footer-bottom-link {
+    color: var(--emu-text-muted, #666666);
+    text-decoration: none;
+    transition: color var(--emu-transition-fast, 150ms ease);
+}
+
+.footer-bottom-link:hover {
+    color: var(--emu-red, #7D0802);
+}

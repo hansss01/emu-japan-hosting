@@ -1,0 +1,167 @@
+/* ==========================================================
+   EMU Japan Web
+   base/typography.css - Typography Hierarchy & Utilities
+   ========================================================== */
+
+
+/* 1. Headings */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.emu-h1,
+.emu-h2,
+.emu-h3,
+.emu-h4,
+.emu-h5,
+.emu-h6 {
+    color: var(--emu-text);
+    font-weight: 700;
+    line-height: 1.25;
+    margin-bottom: var(--emu-space-3);
+}
+
+h1,
+.emu-h1 {
+    font-size: 2rem;
+}
+
+
+/* 32px */
+
+h2,
+.emu-h2 {
+    font-size: 1.625rem;
+}
+
+
+/* 26px */
+
+h3,
+.emu-h3 {
+    font-size: 1.375rem;
+}
+
+
+/* 22px */
+
+h4,
+.emu-h4 {
+    font-size: 1.125rem;
+}
+
+
+/* 18px */
+
+h5,
+.emu-h5 {
+    font-size: 1rem;
+}
+
+
+/* 16px */
+
+h6,
+.emu-h6 {
+    font-size: 0.875rem;
+}
+
+
+/* 14px */
+
+
+/* 2. Body Text & Paragraphs */
+
+p {
+    margin-bottom: var(--emu-space-3);
+    color: var(--emu-text);
+}
+
+p:last-child {
+    margin-bottom: 0;
+}
+
+.emu-lead {
+    font-size: 1.125rem;
+    color: var(--emu-text-secondary);
+    line-height: 1.6;
+}
+
+.emu-small,
+small {
+    font-size: 0.8125rem;
+    /* 13px */
+    color: var(--emu-text-muted);
+}
+
+
+/* 3. Japanese Language Font Tuning */
+
+.emu-jp {
+    font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Meiryo", var(--emu-font-primary);
+    line-height: 1.6;
+}
+
+.emu-furigana {
+    font-size: 0.7em;
+    color: var(--emu-text-secondary);
+}
+
+
+/* 4. Weight & Text Style Helpers */
+
+.fw-regular {
+    font-weight: 400 !important;
+}
+
+.fw-medium {
+    font-weight: 500 !important;
+}
+
+.fw-semibold {
+    font-weight: 600 !important;
+}
+
+.fw-bold {
+    font-weight: 700 !important;
+}
+
+.text-emu-red {
+    color: var(--emu-red) !important;
+}
+
+.text-emu-secondary {
+    color: var(--emu-text-secondary) !important;
+}
+
+.text-emu-muted {
+    color: var(--emu-text-muted) !important;
+}
+
+.text-emu-success {
+    color: var(--emu-success) !important;
+}
+
+
+/* 5. Responsive Adjustments */
+
+@media (max-width: 767.98px) {
+    h1,
+    .emu-h1 {
+        font-size: 1.625rem;
+    }
+    /* 26px di Mobile */
+    h2,
+    .emu-h2 {
+        font-size: 1.375rem;
+    }
+    /* 22px di Mobile */
+    h3,
+    .emu-h3 {
+        font-size: 1.1875rem;
+    }
+    /* 19px di Mobile */
+}

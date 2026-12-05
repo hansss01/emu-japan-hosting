@@ -1,0 +1,50 @@
+/* =============================================================
+   ANALYTICS.CSS - EMU Japan Admin Analytics Styles
+   Consumes Design Tokens from: admin-core.css
+   ============================================================= */
+
+.analytics-container {
+    padding-bottom: 2rem;
+}
+
+
+/* Custom Table Row Hover & Typography */
+
+.analytics-container .table tbody tr {
+    transition: var(--admin-transition);
+}
+
+.analytics-container .table tbody tr:hover {
+    background-color: var(--admin-bg-section) !important;
+}
+
+
+/* Custom Progress Bar Standard */
+
+.analytics-container .progress {
+    border-radius: var(--admin-radius-pill);
+    overflow: hidden;
+}
+
+
+/* Utility Font Sizes */
+
+.fs-xs {
+    font-size: var(--admin-fs-xs, 0.75rem) !important;
+}
+
+.fs-sm {
+    font-size: var(--admin-fs-sm, 0.8125rem) !important;
+}
+
+
+/* Custom Semantic Helper Colors */
+
+.text-teal {
+    color: #0D9488 !important;
+}
+
+.bg-teal {
+    background-color: #0D9488 !important;
+    color: #FFFFFF !important;
+}

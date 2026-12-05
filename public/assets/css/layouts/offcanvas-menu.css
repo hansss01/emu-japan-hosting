@@ -1,0 +1,134 @@
+/* ==========================================================
+   EMU Japan Web - Offcanvas Menu Stylesheet
+   File: public/assets/css/layouts/offcanvas-menu.css
+========================================================== */
+
+
+/* 1. CONTAINER & LAYOUT */
+
+.emu-offcanvas {
+    width: 280px !important;
+    border-right: 1px solid var(--emu-border, #A6A6A6);
+    background-color: var(--emu-white, #FFFFFF);
+}
+
+.logo-title {
+    font-size: 1.05rem;
+    letter-spacing: -0.01em;
+    color: var(--emu-text, #000000) !important;
+}
+
+
+/* Micro & Extra Small Typography Helpers */
+
+.micro-text {
+    font-size: 0.75rem;
+    /* 12px */
+}
+
+.extra-small {
+    font-size: 0.813rem;
+    /* 13px */
+}
+
+
+/* 2. GROUP TITLE */
+
+.nav-group-title {
+    font-size: 0.688rem;
+    /* 11px */
+    letter-spacing: 0.08em;
+    color: var(--emu-text-disabled, #A6A6A6) !important;
+}
+
+
+/* 3. MENU LINKS & ACTIVE INDICATOR */
+
+.nav-menu-link {
+    display: flex;
+    align-items: center;
+    padding: 8px 12px;
+    margin-bottom: 2px;
+    border-radius: var(--emu-radius-sm, 6px);
+    color: var(--emu-text-secondary, #333333);
+    font-size: 0.875rem;
+    /* 14px */
+    font-weight: 500;
+    text-decoration: none;
+    position: relative;
+    transition: all var(--emu-transition-fast, 150ms ease);
+}
+
+
+/* Hover State */
+
+.nav-menu-link:hover {
+    background-color: var(--emu-surface-soft, #F1F3F5);
+    color: var(--emu-red, #7D0802);
+}
+
+.nav-menu-link:hover .nav-icon {
+    color: var(--emu-red, #7D0802);
+}
+
+
+/* Active State with Left Line Indicator */
+
+.nav-menu-link.active {
+    background-color: var(--emu-red-light, #F9EAEA);
+    color: var(--emu-red, #7D0802);
+    font-weight: 600;
+}
+
+.nav-menu-link.active::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 6px;
+    bottom: 6px;
+    width: 3px;
+    background-color: var(--emu-red, #7D0802);
+    border-radius: 0 2px 2px 0;
+}
+
+
+/* 4. ICONS UNIFORMITY */
+
+.nav-icon {
+    font-size: 1.1rem;
+    width: 24px;
+    margin-right: 8px;
+    color: var(--emu-text-muted, #666666);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: color var(--emu-transition-fast, 150ms ease);
+}
+
+.nav-menu-link.active .nav-icon {
+    color: var(--emu-red, #7D0802);
+}
+
+
+/* 5. BUTTONS & PROFILE HOVER */
+
+.btn-danger-emu {
+    background-color: var(--emu-red, #7D0802);
+    border-color: var(--emu-red, #7D0802);
+    color: var(--emu-white, #FFFFFF);
+    transition: background-color var(--emu-transition-fast, 150ms ease);
+}
+
+.btn-danger-emu:hover {
+    background-color: var(--emu-red-hover, #960A03);
+    border-color: var(--emu-red-hover, #960A03);
+    color: var(--emu-white, #FFFFFF);
+}
+
+.hover-bg-light:hover {
+    background-color: var(--emu-surface-soft, #F1F3F5);
+}
+
+.hover-text-danger:hover {
+    color: var(--emu-danger, #DC3545) !important;
+}

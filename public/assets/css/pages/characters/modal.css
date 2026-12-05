@@ -1,0 +1,221 @@
+/* ==========================================================
+   EMU JAPAN - CHARACTER DETAIL MODAL STYLESHEET
+   File: public/assets/css/pages/characters/modal.css
+   System: EMU Japan Design System v2.3
+   ========================================================== */
+
+
+/* 1. Modal Container & Content Base */
+
+.character-modal-content {
+    background-color: var(--emu-white, #FFFFFF);
+    border-radius: var(--emu-radius-lg, 12px);
+}
+
+
+/* ==========================================================
+   EMU JAPAN - CHARACTER MODAL NAVIGATION BUTTONS
+   ========================================================== */
+
+
+/* Pastikan dialog modal memiliki ruang/overflow yang cukup di desktop & mobile */
+
+#charDetailModal .modal-dialog {
+    max-width: 460px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+/* Styling Utama Tombol Navigasi Kiri & Kanan */
+
+.btn-char-nav {
+    width: 44px;
+    height: 44px;
+    background-color: #ffffff;
+    color: var(--emu-red, #7D0802);
+    border: 1px solid var(--emu-border-light, #E0E0E0) !important;
+    z-index: 1065;
+    /* Di atas modal-content */
+    cursor: pointer;
+    transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+
+/* Position Offset Kiri & Kanan (Mengambang di Luar Card) */
+
+.btn-char-prev {
+    left: -56px !important;
+}
+
+.btn-char-next {
+    right: -56px !important;
+}
+
+
+/* Hover & Active State */
+
+.btn-char-nav:hover {
+    background-color: var(--emu-red, #7D0802);
+    color: #ffffff;
+    transform: translateY(-50%) scale(1.08);
+    box-shadow: 0 8px 20px rgba(125, 8, 2, 0.25) !important;
+}
+
+.btn-char-nav:active {
+    transform: translateY(-50%) scale(0.95);
+}
+
+
+/* Disabled State (Misal di ujung huruf pertama/terakhir) */
+
+.btn-char-nav:disabled,
+.btn-char-nav.disabled {
+    opacity: 0.3;
+    cursor: not-allowed;
+    pointer-events: none;
+}
+
+
+/* Adaptasi Layar Kecil / Mobile (< 576px) */
+
+
+/* Pada layar HP, tombol ditarik sedikit ke dalam agar tidak keluar dari layar */
+
+@media (max-width: 576px) {
+    #charDetailModal .modal-dialog {
+        margin: 0.75rem;
+    }
+    .btn-char-nav {
+        width: 38px;
+        height: 38px;
+    }
+    .btn-char-prev {
+        left: 8px !important;
+    }
+    .btn-char-next {
+        right: 8px !important;
+    }
+}
+
+
+/* Badges Header */
+
+.emu-badge-type {
+    background-color: var(--emu-red-light, #F9EAEA);
+    color: var(--emu-red, #7D0802);
+    font-size: 0.725rem;
+    padding: 4px 10px;
+    border-radius: var(--emu-radius-pill, 999px);
+}
+
+.emu-badge-group {
+    background-color: var(--emu-surface-soft, #F1F3F5);
+    color: var(--emu-text-muted, #666666);
+    border: 1px solid var(--emu-border-light, #E0E0E0);
+    font-size: 0.725rem;
+    padding: 3px 10px;
+    border-radius: var(--emu-radius-pill, 999px);
+}
+
+
+/* 2. Main Character Display Card */
+
+.char-detail-display-card {
+    background-color: var(--emu-bg, #F8F9FA);
+    border-color: var(--emu-border-light, #E0E0E0) !important;
+}
+
+.char-detail-jp {
+    font-size: 3.5rem;
+    line-height: 1;
+    color: var(--emu-text, #000000);
+    font-family: var(--emu-font-jp, "Noto Sans JP", sans-serif);
+}
+
+@media (min-width: 768px) {
+    .char-detail-jp {
+        font-size: 4.5rem;
+    }
+}
+
+.char-detail-romaji {
+    font-size: 1rem;
+    color: var(--emu-text-muted, #666666);
+}
+
+
+/* 3. Audio TTS Buttons */
+
+.btn-tts-main {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background-color: var(--emu-white, #FFFFFF);
+    color: var(--emu-red, #7D0802);
+    box-shadow: var(--emu-shadow-sm, 0 1px 3px rgba(0, 0, 0, 0.08));
+    transition: var(--emu-transition-fast, 150ms ease);
+}
+
+.btn-tts-main:hover {
+    background-color: var(--emu-red, #7D0802);
+    color: var(--emu-white, #FFFFFF);
+}
+
+.btn-tts-sub {
+    color: var(--emu-text-muted, #666666) !important;
+    transition: var(--emu-transition-fast, 150ms ease);
+}
+
+.btn-tts-sub:hover {
+    color: var(--emu-red, #7D0802) !important;
+}
+
+
+/* 4. Example Word Box */
+
+.char-example-box {
+    background-color: var(--emu-bg, #F8F9FA);
+    border-color: var(--emu-border-light, #E0E0E0) !important;
+}
+
+.char-example-box .example-label {
+    color: var(--emu-text-muted, #666666);
+}
+
+.char-example-box .example-japanese {
+    font-size: 1.25rem;
+    color: var(--emu-text, #000000);
+}
+
+.char-example-box .example-meaning {
+    color: var(--emu-text-secondary, #333333);
+}
+
+
+/* 5. Custom EMU Action Button */
+
+.btn-emu-action {
+    background-color: transparent;
+    border: 1px solid var(--emu-red, #7D0802);
+    color: var(--emu-red, #7D0802);
+    transition: var(--emu-transition-fast, 150ms ease);
+}
+
+.btn-emu-action:hover {
+    background-color: var(--emu-red-light, #F9EAEA);
+    color: var(--emu-red, #7D0802);
+}
+
+
+/* State jika karakter sudah ditandai dipelajari */
+
+.btn-emu-action.is-learned {
+    background-color: var(--emu-red, #7D0802);
+    color: var(--emu-white, #FFFFFF);
+}
+
+.btn-emu-action.is-learned:hover {
+    background-color: var(--emu-red-hover, #960A03);
+    color: var(--emu-white, #FFFFFF);
+}

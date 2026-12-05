@@ -1,0 +1,257 @@
+/* =====================================================
+   QUIZ SESSION PAGE STYLES
+===================================================== */
+
+.quiz-session {
+    background-color: #f8f9fa;
+    min-height: calc(100vh - 80px);
+}
+
+
+/* Header Kuis & Timer */
+
+.quiz-header {
+    background: #ffffff;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.timer-box {
+    font-size: 1rem;
+    color: #212529;
+}
+
+
+/* Penyesuaian khusus teks progress soal */
+
+.question-progress {
+    text-align: center;
+    font-weight: normal !important;
+}
+
+.question-progress span {
+    font-weight: normal !important;
+}
+
+
+/* Grid & Layout Utama */
+
+.quiz-body {
+    display: grid;
+    grid-template-columns: 1fr 300px;
+    gap: 1.5rem;
+    align-items: start;
+}
+
+
+/* Card Soal */
+
+.question-card {
+    background: #ffffff;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    border-radius: 16px;
+    padding: 2rem;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.03);
+}
+
+
+/* Pilihan Jawaban */
+
+.question-options {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.option-item {
+    position: relative;
+}
+
+.answer-radio {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.option-label {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.85rem 1.25rem;
+    background-color: #ffffff;
+    border: 1.5px solid #e9ecef;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    user-select: none;
+}
+
+.option-label:hover {
+    background-color: #f8f9fa;
+    border-color: #ced4da;
+}
+
+.answer-radio:checked+.option-label {
+    background-color: #fff5f5;
+    border-color: #9d0b03;
+    color: #9d0b03;
+}
+
+.option-letter {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background-color: #f1f3f5;
+    font-weight: 700;
+    font-size: 0.85rem;
+    color: #495057;
+    flex-shrink: 0;
+    transition: all 0.2s ease;
+}
+
+.answer-radio:checked+.option-label .option-letter {
+    background-color: #9d0b03;
+    color: #ffffff;
+}
+
+.option-text {
+    font-size: 0.95rem;
+    line-height: 1.4;
+}
+
+
+/* Navigasi Tombol */
+
+.question-navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+/* Sidebar & Grid Soal */
+
+.sidebar-card {
+    background: #ffffff;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    border-radius: 16px;
+    padding: 1.25rem;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.03);
+    position: sticky;
+    top: 20px;
+}
+
+.sidebar-title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #212529;
+    margin-bottom: 1rem;
+}
+
+.sidebar-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.875rem;
+    color: #6c757d;
+    margin-bottom: 1rem;
+}
+
+.question-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 0.5rem;
+    max-height: 260px;
+    overflow-y: auto;
+    padding-right: 4px;
+}
+
+.question-number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 38px;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    background-color: #ffffff;
+    font-weight: 600;
+    font-size: 0.875rem;
+    color: #495057;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.question-number:hover {
+    background-color: #e9ecef;
+}
+
+.question-number.active {
+    border-color: #9d0b03 !important;
+    background-color: #9d0b03 !important;
+    color: #ffffff !important;
+}
+
+.question-number.completed {
+    background-color: #d1e7dd;
+    border-color: #a3cfbb;
+    color: #0f5132;
+}
+
+.question-number.completed.active {
+    background-color: #9d0b03 !important;
+    border-color: #9d0b03 !important;
+    color: #ffffff !important;
+}
+
+
+/* Legend Status */
+
+.sidebar-legend {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    font-size: 0.8rem;
+    color: #6c757d;
+    margin-bottom: 1.25rem;
+}
+
+.sidebar-legend div {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.legend {
+    width: 12px;
+    height: 12px;
+    border-radius: 3px;
+    display: inline-block;
+}
+
+.legend.completed {
+    background-color: #d1e7dd;
+    border: 1px solid #a3cfbb;
+}
+
+.legend.unanswered {
+    background-color: #ffffff;
+    border: 1px solid #dee2e6;
+}
+
+.legend.active {
+    background-color: #9d0b03;
+}
+
+
+/* Responsive Breakpoint */
+
+@media (max-width: 991.98px) {
+    .quiz-body {
+        grid-template-columns: 1fr;
+    }
+    .sidebar-card {
+        position: static;
+    }
+}

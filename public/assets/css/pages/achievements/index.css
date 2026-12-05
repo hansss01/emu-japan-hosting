@@ -1,0 +1,136 @@
+/**
+ * ============================================================================
+ * PAGE: ACHIEVEMENTS & BADGES GALLERY
+ * EMU Japan - Japanese Learning Reference Interface
+ * File: public/assets/css/pages/achievements/index.css
+ * ============================================================================
+ */
+
+
+/* ==========================================================================
+   1. HERO BANNER & STATS
+   ========================================================================== */
+
+.bg-gradient-danger {
+    background: linear-gradient(135deg, #dc3545 0%, #a71d2a 100%) !important;
+}
+
+.line-height-1 {
+    line-height: 1 !important;
+}
+
+.micro-text {
+    font-size: 0.725rem !important;
+    letter-spacing: 0.3px;
+}
+
+.extra-small {
+    font-size: 0.8rem !important;
+}
+
+.fs-7 {
+    font-size: 0.875rem !important;
+}
+
+
+/* ==========================================================================
+   2. BADGE CARD STYLING & ANIMATION
+   ========================================================================== */
+
+.transition-all {
+    transition: all 0.25s cubic-bezier(0.165, 0.84, 0.44, 1) !important;
+}
+
+.js-badge-card .card {
+    border: 1px solid rgba(0, 0, 0, 0.06) !important;
+    min-height: 220px;
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* Hover Effect pada Kartu Badge */
+
+.js-badge-card .card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08) !important;
+}
+
+
+/* Badge Icon Container */
+
+.js-badge-card .bi {
+    transition: transform 0.3s ease;
+}
+
+.js-badge-card:hover .bi {
+    transform: scale(1.1);
+}
+
+
+/* Sub-elemen warna lembut untuk Bootstrap 5 fallback */
+
+.bg-success-subtle {
+    background-color: #d1e7dd !important;
+}
+
+.text-success {
+    color: #0f5132 !important;
+}
+
+.bg-warning-subtle {
+    background-color: #fff3cd !important;
+}
+
+.text-warning {
+    color: #664d03 !important;
+}
+
+.bg-secondary-subtle {
+    background-color: #e2e3e5 !important;
+}
+
+.bg-primary-subtle {
+    background-color: #cfe2ff !important;
+}
+
+
+/* ==========================================================================
+   3. UTILITIES & HELPER CLASSES
+   ========================================================================== */
+
+.line-clamp-2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    min-height: 2.4em;
+}
+
+
+/* Custom Active State untuk Tombol Filter */
+
+.js-badge-filter.active {
+    box-shadow: 0 4px 10px rgba(220, 53, 69, 0.25);
+}
+
+
+/* Responsif Layar Kecil */
+
+@media (max-width: 575.98px) {
+    .js-badge-card .card {
+        padding: 0.85rem !important;
+    }
+    .js-badge-card .card h6 {
+        font-size: 0.8rem !important;
+    }
+    .js-badge-card .card .bi {
+        font-size: 1.5rem !important;
+    }
+    .js-badge-card .card .rounded-circle {
+        width: 50px !important;
+        height: 50px !important;
+        padding: 0.5rem !important;
+    }
+}

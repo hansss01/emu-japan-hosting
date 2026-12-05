@@ -1,0 +1,10 @@
+/* ==========================================================
+   EMU JAPAN - CONVERSATION MODULE ENTRYPOINT STYLESHEET
+   File: public/assets/css/pages/conversation/index.css
+   System: EMU Japan Design System v2.3
+   ========================================================== */
+
+
+/* Entrypoint stylesheet yang mengarah langsung ke main conversation.css */
+
+@import url('./conversation.css');

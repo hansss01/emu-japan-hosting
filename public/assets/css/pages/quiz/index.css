@@ -1,0 +1,181 @@
+/* =====================================================
+   EMU JAPAN - QUIZ INDEX & BENTO LIST STYLES
+   File: public/assets/css/pages/quiz/quiz-index.css
+   System: EMU Japan Design System v2.3
+   ===================================================== */
+
+@import url('./quiz.css');
+
+/* ----------------------------------------------------------
+   1. BENTO CARD KATEGORI KUIS (GRID LIST VIEW)
+   ---------------------------------------------------------- */
+
+.quiz-category-card-link {
+    display: block;
+    text-decoration: none !important;
+    color: inherit;
+}
+
+.quiz-category-card {
+    border: 1px solid var(--emu-border-light, #E9ECEF) !important;
+    background: var(--emu-white, #FFFFFF);
+    border-radius: var(--emu-radius-lg, 14px) !important;
+    transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.25s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.25s ease;
+    height: 100% !important;
+}
+
+.quiz-category-card-link:hover .quiz-category-card {
+    border-color: var(--emu-red, #7D0802) !important;
+    transform: translateY(-4px);
+    box-shadow: 0 12px 28px rgba(125, 8, 2, 0.12) !important;
+}
+
+
+/* Header Box Merah Spotlight */
+
+.quiz-card-header-box {
+    background: linear-gradient(135deg, var(--emu-red, #7D0802) 0%, #a10e07 100%) !important;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    padding: 0.625rem 0.75rem !important;
+}
+
+@media (min-width: 576px) {
+    .quiz-card-header-box {
+        padding: 0.875rem 1rem !important;
+    }
+}
+
+
+/* Ikon Bulat Header Kategori */
+
+.quiz-card-icon-wrapper {
+    width: 28px !important;
+    height: 28px !important;
+    font-size: 0.825rem !important;
+    transition: transform 0.2s ease;
+}
+
+@media (min-width: 576px) {
+    .quiz-card-icon-wrapper {
+        width: 34px !important;
+        height: 34px !important;
+        font-size: 1rem !important;
+    }
+}
+
+.quiz-category-card-link:hover .quiz-card-icon-wrapper {
+    transform: scale(1.08);
+}
+
+.quiz-card-title {
+    font-size: 0.925rem !important;
+}
+
+@media (min-width: 576px) {
+    .quiz-card-title {
+        font-size: 1rem !important;
+    }
+}
+
+
+/* Body & Deskripsi Bento Card */
+
+.quiz-card-body {
+    display: flex;
+    flex-direction: column;
+    padding: 0.625rem 0.75rem !important;
+}
+
+@media (min-width: 576px) {
+    .quiz-card-body {
+        padding: 0.875rem 1rem !important;
+    }
+}
+
+.category-desc {
+    color: var(--emu-text-muted, #64748B);
+    line-height: 1.5;
+    font-size: 0.75rem !important;
+}
+
+@media (min-width: 576px) {
+    .category-desc {
+        font-size: 0.8125rem !important;
+    }
+}
+
+.line-clamp-2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+
+/* ----------------------------------------------------------
+   2. BENTO CARD FOOTER & ACTION BUTTONS
+   ---------------------------------------------------------- */
+
+.quiz-card-footer {
+    padding: 0.625rem 0.75rem !important;
+    padding-top: 0 !important;
+}
+
+@media (min-width: 576px) {
+    .quiz-card-footer {
+        padding: 0.875rem 1rem !important;
+        padding-top: 0 !important;
+    }
+}
+
+.category-footer-badge {
+    font-size: 0.7rem;
+    font-weight: 700;
+    padding: 0.2rem 0.55rem;
+    border-radius: var(--emu-radius-pill, 999px);
+    background-color: rgba(125, 8, 2, 0.08);
+    color: var(--emu-red, #7D0802);
+    letter-spacing: 0.03em;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
+    transition: all 0.2s ease;
+}
+
+.quiz-category-card-link:hover .category-footer-badge {
+    background-color: var(--emu-red, #7D0802);
+    color: #FFFFFF;
+}
+
+
+/* Tombol Lingkaran Panah Kanan Bawah */
+
+.btn-icon-arrow {
+    width: 28px !important;
+    height: 28px !important;
+    font-size: 0.8rem !important;
+    background-color: var(--emu-surface-soft, #F8FAFC);
+    color: var(--emu-text-muted, #64748B);
+    transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (min-width: 576px) {
+    .btn-icon-arrow {
+        width: 32px !important;
+        height: 32px !important;
+        font-size: 0.9rem !important;
+    }
+}
+
+.quiz-category-card-link:hover .btn-icon-arrow {
+    background-color: var(--emu-red, #7D0802);
+    color: #FFFFFF !important;
+    transform: translateX(3px);
+    box-shadow: 0 4px 10px rgba(125, 8, 2, 0.25);
+}
+
+.quiz-card-footer .border-top {
+    border-top: 1px solid var(--emu-border-light, #E9ECEF) !important;
+}

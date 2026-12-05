@@ -1,0 +1,185 @@
+/* =====================================================
+   CONVERSATION PAGE
+===================================================== */
+
+.categories-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+
+/* =====================================================
+   HERO
+===================================================== */
+
+.materials-hero-progress {
+    background: #fff;
+    border: 1px solid #ececec;
+}
+
+.global-percent-display {
+    font-size: 2rem;
+    color: #9d0b03;
+}
+
+.global-progress-bar {
+    height: 8px;
+    border-radius: 20px;
+    background: #ececec;
+    overflow: hidden;
+}
+
+
+/* =====================================================
+   CATEGORY CARD
+===================================================== */
+
+.category-card {
+    border: none;
+    border-radius: 20px;
+    overflow: hidden;
+    transition: .25s;
+}
+
+.category-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, .08);
+}
+
+
+/* =====================================================
+   CATEGORY HEADER
+===================================================== */
+
+.category-header {
+    cursor: pointer;
+    transition: .25s;
+}
+
+.category-header:hover {
+    background: #fafafa;
+}
+
+.category-icon-box {
+    width: 58px;
+    height: 58px;
+    border-radius: 18px;
+    background: #9d0b03;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.45rem;
+}
+
+.category-progress {
+    height: 6px;
+    border-radius: 20px;
+    overflow: hidden;
+    background: #ececec;
+}
+
+.category-progress .progress-bar {
+    border-radius: 20px;
+}
+
+
+/* =====================================================
+   TOGGLE
+===================================================== */
+
+.toggle-icon-wrapper {
+    width: 34px;
+    height: 34px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.toggle-icon {
+    transition: .3s;
+}
+
+.category-header[aria-expanded="true"] .toggle-icon {
+    transform: rotate(180deg);
+}
+
+
+/* =====================================================
+   LIST ITEM
+===================================================== */
+
+.lesson-item {
+    transition: .25s;
+    border-radius: 15px;
+}
+
+.lesson-item:hover {
+    border-color: #9d0b03 !important;
+    background: #fff !important;
+    transform: translateX(5px);
+}
+
+.lesson-item .fw-semibold {
+    font-size: .95rem;
+}
+
+.lesson-item .small {
+    font-size: .82rem;
+}
+
+.status-icon {
+    width: 28px;
+    display: flex;
+    justify-content: center;
+}
+
+
+/* =====================================================
+   BADGE
+===================================================== */
+
+.badge {
+    font-size: .72rem;
+}
+
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media(max-width:768px) {
+    .category-icon-box {
+        width: 50px;
+        height: 50px;
+        font-size: 1.2rem;
+    }
+    .global-percent-display {
+        font-size: 1.6rem;
+    }
+    .category-header {
+        padding: 18px !important;
+    }
+    .lesson-item {
+        padding: 15px !important;
+    }
+}
+
+@media(max-width:576px) {
+    .materials-hero-progress {
+        padding: 20px !important;
+    }
+    .category-header h5 {
+        font-size: .95rem;
+    }
+    .lesson-item .fw-semibold {
+        font-size: .88rem;
+    }
+    .lesson-item .small {
+        display: none;
+    }
+    .badge {
+        font-size: .65rem;
+    }
+}

@@ -1,0 +1,133 @@
+/* ==========================================================
+   EMU JAPAN - STATS COUNTER STYLESHEET (UNIFIED DESIGN v2.3)
+   File: public/assets/css/pages/dashboard/stats-counter.css
+   ========================================================== */
+
+
+/* Header & Eyebrow Label */
+
+.emu-stats-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--emu-space-2, 8px);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: var(--emu-red, #7D0802);
+    text-transform: uppercase;
+}
+
+.emu-stats-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background-color: var(--emu-red, #7D0802);
+}
+
+.emu-stats-title {
+    font-size: 1.65rem;
+    font-weight: 800;
+    color: var(--emu-text, #000000);
+    margin-bottom: 2px;
+    letter-spacing: -0.02em;
+}
+
+.emu-stats-sub {
+    font-size: 0.875rem;
+    color: var(--emu-text-muted, #666666);
+    margin-bottom: 0;
+}
+
+
+/* Stats Card Item */
+
+.emu-stats-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+    background-color: var(--emu-white, #FFFFFF);
+    border: 1px solid var(--emu-border, #A6A6A6);
+    border-radius: var(--emu-radius-md, 8px);
+    padding: var(--emu-space-4, 16px);
+    text-decoration: none !important;
+    transition: transform 150ms ease, border-color 150ms ease, box-shadow 150ms ease;
+}
+
+.emu-stats-card:hover {
+    transform: translateY(-3px);
+    border-color: var(--emu-red, #7D0802);
+    box-shadow: 0 4px 12px rgba(125, 8, 2, 0.08);
+}
+
+
+/* Icon Box Style */
+
+.emu-stats-icon-box {
+    width: 42px;
+    height: 42px;
+    border-radius: var(--emu-radius-sm, 6px);
+    background-color: var(--emu-red-light, #F9EAEA);
+    color: var(--emu-red, #7D0802);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+}
+
+
+/* Counter & Text Typography */
+
+.emu-stats-number {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--emu-text, #000000);
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+}
+
+.emu-stats-card-label {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--emu-text, #000000);
+    margin-bottom: 2px;
+}
+
+.emu-stats-card-sub {
+    display: block;
+    font-size: 0.78rem;
+    color: var(--emu-text-muted, #666666);
+}
+
+
+/* Live Pulse Indicator */
+
+.emu-stats-status-text {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--emu-space-2, 8px);
+    font-size: 0.8rem;
+    color: var(--emu-text-muted, #666666);
+}
+
+.emu-pulse-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: #10B981;
+    display: inline-block;
+    box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.4);
+    animation: emuPulse 2s infinite;
+}
+
+@keyframes emuPulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.4);
+    }
+    70% {
+        box-shadow: 0 0 0 6px rgba(16, 185, 129, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(16, 185, 129, 0);
+    }
+}

@@ -1,0 +1,120 @@
+/* ==========================================
+   EMU Japan - Character Learning Component Style
+   ========================================== */
+
+
+/* ------------------------------------------
+   1. Utility & Layout Basics
+   ------------------------------------------ */
+
+.transition-all {
+    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.cursor-pointer {
+    cursor: pointer;
+}
+
+.fs-7 {
+    font-size: 0.75rem !important;
+}
+
+
+/* ------------------------------------------
+   2. Character Grid
+   ------------------------------------------ */
+
+.character-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(90px, 1fr));
+    gap: 0.75rem;
+}
+
+@media (min-width: 576px) {
+    .character-grid {
+        grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+        gap: 1rem;
+    }
+}
+
+
+/* ------------------------------------------
+   3. Character Card (Individual Item)
+   ------------------------------------------ */
+
+.character-card {
+    user-select: none;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+}
+
+.character-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(220, 53, 69, 0.12) !important;
+    border-color: #dc3545 !important;
+}
+
+.character-card:active {
+    transform: translateY(-1px);
+}
+
+
+/* Card State: Learned */
+
+.character-card.is-learned {
+    background-color: #f8fff9 !important;
+    border-color: #a3daab !important;
+}
+
+.character-card.is-learned:hover {
+    box-shadow: 0 6px 12px rgba(25, 135, 84, 0.15) !important;
+    border-color: #198754 !important;
+}
+
+.character-card .char-jp {
+    font-family: "Noto Sans JP", "Hiragino Sans", "Meiryo", sans-serif;
+}
+
+
+/* ------------------------------------------
+   4. Character Hero & Progress Section
+   ------------------------------------------ */
+
+.character-hero .btn-group .btn {
+    border: none;
+}
+
+.character-hero .progress-bar {
+    transition: width 0.4s ease-in-out;
+}
+
+
+/* ------------------------------------------
+   5. Character Detail Modal
+   ------------------------------------------ */
+
+.character-modal-content {
+    border-radius: 1.25rem !important;
+}
+
+.char-detail-display-card {
+    background: radial-gradient(circle, rgba(220, 53, 69, 0.05) 0%, rgba(248, 249, 250, 1) 100%);
+}
+
+.char-detail-jp {
+    font-family: "Noto Sans JP", "Hiragino Sans", "Meiryo", sans-serif;
+}
+
+.char-example-box {
+    background-color: #f8f9fa;
+}
+
+.char-example-box .example-japanese {
+    font-family: "Noto Sans JP", "Hiragino Sans", "Meiryo", sans-serif;
+}
+
+
+/* Adjustments for dark-mode or subtle backdrop if needed */
+
+.modal-backdrop.show {
+    opacity: 0.4;
+}

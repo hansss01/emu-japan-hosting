@@ -1,0 +1,15 @@
+/**
+ * Admin Settings Styling - EMU Japan
+ * File: public/css/admin/settings.css
+ */
+
+.form-switch .form-check-input {
+    width: 2.5em;
+    height: 1.25em;
+    cursor: pointer;
+}
+
+.form-switch .form-check-input:checked {
+    background-color: #dc3545;
+    border-color: #dc3545;
+}

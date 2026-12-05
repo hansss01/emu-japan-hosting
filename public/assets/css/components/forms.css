@@ -1,0 +1,47 @@
+/* ==========================================================
+   EMU Japan Web
+   components/forms.css - Form Controls & Inputs
+   ========================================================== */
+
+.emu-form-group {
+    margin-bottom: var(--emu-space-4, 16px);
+}
+
+.emu-label {
+    display: block;
+    margin-bottom: var(--emu-space-2, 8px);
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--emu-text);
+}
+
+.emu-input,
+.emu-select,
+.emu-textarea {
+    width: 100%;
+    padding: 10px 14px;
+    background-color: var(--emu-white);
+    border: 1px solid var(--emu-border-strong);
+    border-radius: var(--emu-radius-md);
+    font-size: 0.875rem;
+    color: var(--emu-text);
+    transition: var(--emu-transition-fast);
+}
+
+.emu-input:focus,
+.emu-select:focus,
+.emu-textarea:focus {
+    outline: none;
+    border-color: var(--emu-red);
+    box-shadow: 0 0 0 3px rgba(157, 11, 3, 0.12);
+}
+
+.emu-input::placeholder,
+.emu-textarea::placeholder {
+    color: var(--emu-text-disabled);
+}
+
+.emu-textarea {
+    min-height: 100px;
+    resize: vertical;
+}

@@ -1,0 +1,59 @@
+/**
+ * EMU JAPAN WEB - TTS UI Component Stylesheet
+ * File: public/assets/css/components/tts-player.css
+ */
+
+.emu-tts {
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.emu-tts-wrapper {
+    transition: all 0.2s ease-in-out;
+}
+
+
+/* Mode Tombol Ringkas (.emu-tts-btn) */
+
+button.emu-tts-btn,
+.emu-tts-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    border: none;
+    padding: 0.25rem 0.4rem;
+    color: var(--bs-primary, #0d6efd);
+    border-radius: 0.375rem;
+    cursor: pointer;
+    transition: background-color 0.15s ease-in-out, transform 0.1s ease-in-out;
+}
+
+button.emu-tts-btn:hover,
+.emu-tts-btn:hover {
+    background-color: rgba(13, 110, 253, 0.1);
+    transform: scale(1.05);
+}
+
+
+/* Transisi dan Animasi Indikator */
+
+.emu-tts .progress-bar {
+    transition: width 0.1s linear;
+}
+
+.animated.pulse {
+    animation: emuPulse 1s infinite;
+}
+
+@keyframes emuPulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.2);
+    }
+    100% {
+        transform: scale(1);
+    }
+}

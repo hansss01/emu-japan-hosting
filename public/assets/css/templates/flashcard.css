@@ -1,0 +1,224 @@
+/* ==========================================
+   FLASHCARD MODULE - WIDE MODERN 2-COLUMN DESIGN
+   ========================================== */
+
+:root {
+    --fc-primary: #dc3545;
+    --fc-primary-hover: #c82333;
+    --fc-bg-card: #ffffff;
+    --fc-border: #e9ecef;
+    --fc-text-main: #212529;
+    --fc-text-muted: #6c757d;
+    --fc-radius: 1.25rem;
+}
+
+
+/* 1. Wrapper mengambil lebar penuh menyesuaikan container utama */
+
+.flashcard-wrapper {
+    perspective: 1000px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+
+/* Main Flip Container (2. Tinggi minimum diperbesar menjadi 700px) */
+
+.flashcard {
+    width: 100%;
+    height: 100%;
+    min-height: 700px;
+    position: relative;
+    transform-style: preserve-3d;
+    transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+    cursor: pointer;
+    border-radius: var(--fc-radius);
+    user-select: none;
+}
+
+.flashcard.flipped {
+    transform: rotateY(180deg);
+}
+
+
+/* Card Faces General (6. Padding lebih lega: 2.5rem 3rem) */
+
+.flashcard-face {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    min-height: 700px;
+    top: 0;
+    left: 0;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+    border-radius: var(--fc-radius);
+    background: var(--fc-bg-card);
+    border: 1px solid var(--fc-border);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    padding: 2.5rem 3rem;
+}
+
+
+/* ==========================================
+   FRONT FACE (SISI DEPAN)
+   ========================================== */
+
+.flashcard-front {
+    z-index: 2;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+
+/* 4. Ukuran kanji depan diperbesar menjadi 10rem */
+
+.kanji-display-front {
+    font-size: 10rem;
+    font-weight: 700;
+    color: var(--fc-text-main);
+    line-height: 1;
+    font-family: "Noto Sans JP", "Hiragino Sans", sans-serif;
+    margin-bottom: 1.5rem;
+}
+
+
+/* ==========================================
+   BACK FACE (SISI BELAKANG - 2 KOLOM)
+   ========================================== */
+
+.flashcard-back {
+    transform: rotateY(180deg);
+    z-index: 1;
+    overflow-y: auto;
+    /* Scroll halus jika konten sangat banyak */
+}
+
+
+/* Layout Utama Belakang dibagi menjadi 2 Kolom (Kiri: Informasi Dasar & Membaca, Kanan: Contoh Penggunaan) */
+
+.flashcard-back-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 2.5rem;
+    height: 100%;
+}
+
+@media (max-width: 991.98px) {
+    .flashcard-back-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+}
+
+
+/* Kolom Kiri: Header Kanji, Arti & Cara Baca */
+
+.flashcard-left-pane {
+    display: flex;
+    flex-direction: column;
+    border-right: 1px solid var(--fc-border);
+    padding-right: 2rem;
+}
+
+@media (max-width: 991.98px) {
+    .flashcard-left-pane {
+        border-right: none;
+        border-bottom: 1px solid var(--fc-border);
+        padding-right: 0;
+        padding-bottom: 1.5rem;
+    }
+}
+
+.kanji-back-display {
+    font-size: 4.5rem;
+    font-weight: 700;
+    color: var(--fc-primary);
+    line-height: 1;
+    font-family: "Noto Sans JP", "Hiragino Sans", sans-serif;
+}
+
+.reading-section-box {
+    background: #fdfdfe;
+    border: 1px solid #f1f3f5;
+    border-radius: 1rem;
+    padding: 1.25rem;
+    margin-top: 1.5rem;
+}
+
+
+/* Kolom Kanan: Contoh Penggunaan */
+
+.flashcard-right-pane {
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+}
+
+.example-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.example-item {
+    padding: 1rem 0;
+}
+
+.example-item:not(:last-child) {
+    border-bottom: 1px solid var(--fc-border);
+}
+
+.example-jp {
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: var(--fc-text-main);
+    font-family: "Noto Sans JP", "Hiragino Sans", sans-serif;
+    line-height: 1.2;
+}
+
+.example-hiragana {
+    font-size: 0.95rem;
+    color: var(--fc-primary);
+    font-weight: 600;
+    margin-top: 0.15rem;
+}
+
+.example-romaji {
+    font-size: 0.85rem;
+    color: var(--fc-text-muted);
+    font-style: italic;
+}
+
+.example-id {
+    font-size: 0.9rem;
+    color: #495057;
+    margin-top: 0.25rem;
+    font-weight: 500;
+}
+
+
+/* ==========================================
+   RESPONSIVE MOBILE ADAPTATION
+   ========================================== */
+
+@media (max-width: 767.98px) {
+    .flashcard-wrapper,
+    .flashcard,
+    .flashcard-face {
+        height: auto !important;
+        min-height: 650px;
+    }
+    .flashcard-face {
+        padding: 1.5rem;
+    }
+    .kanji-display-front {
+        font-size: 7rem;
+    }
+    .kanji-back-display {
+        font-size: 3.5rem;
+    }
+}

@@ -1,0 +1,242 @@
+/**
+ * ============================================================
+ * EMU Japan Web
+ * File        : public/assets/css/pages/flashcards.css
+ * Deskripsi   : Stylesheet Modul Flashcard (Flip Card, Badges, & Layout)
+ * ============================================================
+ */
+
+
+/* ============================================================
+   1. LAYOUT & UTILITIES
+   ============================================================ */
+
+:root {
+    --fc-card-height: 380px;
+    --fc-primary-red: #dc3545;
+    --fc-shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.05);
+    --fc-shadow-hover: 0 12px 24px rgba(0, 0, 0, 0.12);
+    --fc-transition: all 0.3s ease;
+}
+
+.extra-small {
+    font-size: 0.75rem;
+}
+
+.form-input {
+    width: 100%;
+    padding: 0.6rem 1rem;
+    font-size: 0.95rem;
+    border: 1.5px solid #e2e8f0;
+    border-radius: 0.5rem;
+    background-color: #ffffff;
+    transition: var(--fc-transition);
+}
+
+.form-input:focus {
+    border-color: var(--fc-primary-red);
+    box-shadow: 0 0 0 3px rgba(220, 53, 69, 0.15);
+    outline: none;
+}
+
+
+/* ============================================================
+   2. INTERACTIVE FLIP CARD (Sisi Publik / Flashcard Mode)
+   ============================================================ */
+
+.flashcard-wrapper {
+    perspective: 1000px;
+    width: 100%;
+    max-width: 480px;
+    margin: 0 auto 1.5rem auto;
+}
+
+.flashcard-inner {
+    position: relative;
+    width: 100%;
+    min-height: var(--fc-card-height);
+    text-align: center;
+    transition: transform 0.6s cubic-bezier(0.4, 0.2, 0.2, 1);
+    transform-style: preserve-3d;
+    cursor: pointer;
+}
+
+
+/* Efek Flip saat di-hover atau diberi class 'is-flipped' */
+
+.flashcard-wrapper:hover .flashcard-inner,
+.flashcard-inner.is-flipped {
+    transform: rotateY(180deg);
+}
+
+.flashcard-front,
+.flashcard-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    -webkit-backface-visibility: hidden;
+    backface-visibility: hidden;
+    border-radius: 1.25rem;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    background: #ffffff;
+    border: 1px solid #f1f5f9;
+    box-shadow: var(--fc-shadow-sm);
+    transition: var(--fc-transition);
+}
+
+.flashcard-wrapper:hover .flashcard-front,
+.flashcard-wrapper:hover .flashcard-back {
+    box-shadow: var(--fc-shadow-hover);
+}
+
+
+/* Bagian Depan (Kanji & Hiragana) */
+
+.flashcard-front {
+    z-index: 2;
+    transform: rotateY(0deg);
+}
+
+.flashcard-front .kanji-main {
+    font-size: 5rem;
+    font-weight: 800;
+    color: #1e293b;
+    font-family: 'Noto Sans JP', 'Hiragino Sans', 'Meiryo', sans-serif;
+    line-height: 1.1;
+    margin: auto 0;
+}
+
+.flashcard-front .hiragana-sub {
+    font-size: 1.25rem;
+    color: #64748b;
+    font-weight: 500;
+}
+
+
+/* Bagian Belakang (Arti, Onyomi, Kunyomi) */
+
+.flashcard-back {
+    transform: rotateY(180deg);
+    background-color: #fafafa;
+    overflow-y: auto;
+}
+
+.flashcard-back .meaning-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--fc-primary-red);
+    margin-bottom: 1rem;
+}
+
+.flashcard-reading-box {
+    width: 100%;
+    background: #ffffff;
+    border-radius: 0.75rem;
+    padding: 0.75rem;
+    border: 1px solid #e2e8f0;
+    margin-bottom: 0.75rem;
+    text-align: left;
+}
+
+.flashcard-reading-box .reading-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #94a3b8;
+    letter-spacing: 0.5px;
+}
+
+.flashcard-reading-box .reading-value {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #334155;
+}
+
+
+/* ============================================================
+   3. STATUS BADGES & CONTENTSTATUS BADGES
+   ============================================================ */
+
+.badge-status {
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 0.35em 0.8em;
+    border-radius: 50rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+}
+
+.bg-warning-subtle {
+    background-color: #fef3c7 !important;
+}
+
+.text-warning-emphasis {
+    color: #92400e !important;
+}
+
+.bg-success-subtle {
+    background-color: #d1fae5 !important;
+}
+
+.text-success {
+    color: #065f46 !important;
+}
+
+.bg-secondary-subtle {
+    background-color: #f1f5f9 !important;
+}
+
+.text-secondary {
+    color: #475569 !important;
+}
+
+
+/* ============================================================
+   4. ADMIN FORM & EXAMPLES SECTION (Dynamic Form)
+   ============================================================ */
+
+.example-item {
+    transition: var(--fc-transition);
+    border: 1px solid #e2e8f0 !important;
+}
+
+.example-item:hover {
+    border-color: #cbd5e1 !important;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.03);
+}
+
+.btn-remove-example {
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.8rem;
+}
+
+.btn-remove-example:hover {
+    color: #b91c1c !important;
+    text-decoration: underline;
+}
+
+
+/* ============================================================
+   5. RESPONSIVE BREAKPOINTS
+   ============================================================ */
+
+@media (max-width: 576px) {
+     :root {
+        --fc-card-height: 320px;
+    }
+    .flashcard-front .kanji-main {
+        font-size: 3.75rem;
+    }
+    .flashcard-front,
+    .flashcard-back {
+        padding: 1.25rem;
+    }
+}
